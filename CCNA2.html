@@ -1,0 +1,906 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QCM CCNA - FAWA MOUNOUNA SOUDY</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            background-color: #f0f2f5;
+            color: #333;
+            max-width: 800px;
+            margin: 30px auto;
+            padding: 20px;
+        }
+        .quiz-container {
+            background: #fff;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+        }
+        h1 {
+            text-align: center;
+            color: #1a73e8;
+            margin-bottom: 30px;
+        }
+        .question {
+            margin-bottom: 25px;
+            padding: 20px;
+            border-radius: 8px;
+            background-color: #fcfcfc;
+            border: 1px solid #e0e0e0;
+        }
+        .question-title {
+            font-weight: 600;
+            font-size: 1.1em;
+            margin-bottom: 15px;
+            color: #202124;
+        }
+        .options-list {
+            list-style-type: none;
+            padding: 0;
+            margin: 0;
+        }
+        .option-item {
+            display: flex;
+            align-items: flex-start;
+            padding: 10px 14px;
+            margin: 8px 0;
+            border-radius: 6px;
+            border: 1px solid #dadce0;
+            cursor: pointer;
+            transition: background-color 0.2s;
+        }
+        .option-item:hover {
+            background-color: #f8f9fa;
+        }
+        input[type="radio"] {
+            margin-top: 4px;
+            margin-right: 12px;
+            transform: scale(1.1);
+            cursor: pointer;
+        }
+        .btn-submit {
+            display: block;
+            width: 100%;
+            padding: 14px;
+            background-color: #1a73e8;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            transition: background-color 0.2s;
+        }
+        .btn-submit:hover {
+            background-color: #1557b0;
+        }
+        #result {
+            margin-top: 25px;
+            padding: 20px;
+            border-radius: 8px;
+            text-align: center;
+            font-size: 1.3em;
+            font-weight: bold;
+            display: none;
+        }
+        .success {
+            background-color: #e6f4ea;
+            color: #137333;
+            border: 1px solid #ceead6;
+        }
+        .correct-answer {
+            background-color: #e6f4ea !important;
+            border-color: #34a853 !important;
+            color: #137333;
+            font-weight: 500;
+        }
+        .wrong-answer {
+            background-color: #fce8e6 !important;
+            border-color: #ea4335 !important;
+            color: #c5221f;
+        }
+    </style>
+</head>
+<body>
+
+<div class="quiz-container">
+        <h1>FAWA MOUNOUNA SOUDY <br>CCNA 2 - Questions </h1>
+
+
+    <form id="ccnaForm" autocomplete="off">
+
+<!-- Question 1 -->
+<div class="question" data-qtype="single" data-correct="B" >
+    <div class="question-title" >
+        1. Examine the following NAT configuration. What is the problem with this configuration?<br>
+
+<code>interface gi0/0<br>
+ip address 10.10.10.1 255.255.255.0<br>
+ip nat inside<br>
+!<br>
+interface gi0/1<br>
+ip address 10.10.20.1 255.255.255.0<br>
+ip nat inside<br>
+!<br>
+interface serial 0/0<br>
+ip address 172.16.10.64 255.255.255.0<br>
+!<br>
+ip nat pool MYPOOL 172.16.10.1 172.16.10.1 prefix 24<br>
+ip nat inside source list 7 pool MYPOOL overload<br>
+access-list 7 permit 10.10.10.0 0.0.0.31<br>
+access-list 7 permit 10.10.20.0 0.0.0.31</code></div>
+    <ul class="options-list">
+        <label class="option-item"><li><input type="radio" name="found_q1" value="A"> A. The access-list wildcards are misconfigured.</li></label>
+        <label class="option-item"><li><input type="radio" name="found_q1" value="B"> B. The interface serial 0/0 is missing the "ip nat outside" command.</li></label>
+        <label class="option-item"><li><input type="radio" name="found_q1" value="C"> C. The NAT pool cannot consist of a single IP address.</li></label>
+        <label class="option-item"><li><input type="radio" name="found_q1" value="D"> D. You cannot use the "overload" keyword with a NAT pool.</li></label>
+    </ul>
+</div>
+
+
+<!-- Question 2 -->
+<div class="question" data-qtype="single" data-correct="C">
+    <div class="question-title">2. Which wireless security protocol makes the use of CCMP mandatory?</div>
+    <ul class="options-list">
+        <label class="option-item"><li><input type="radio" name="found_q2_alt" value="A"> A. DAI</li></label>
+        <label class="option-item"><li><input type="radio" name="found_q2_alt" value="B"> B. IPsec</li></label>
+        <label class="option-item"><li><input type="radio" name="found_q2_alt" value="C"> C. WPA2</li></label>
+        <label class="option-item"><li><input type="radio" name="found_q2_alt" value="D"> D. WEP</li></label>
+    </ul>
+</div>
+
+
+
+
+<!-- Question 4 -->
+<div class="question" data-qtype="single" data-correct="A">
+    <div class="question-title">4. What declarative language is shown in this example?<br>
+<code>user { 'asequeira':<br>
+ensure => present,<br>
+uid => '1453',<br>
+shell => '/bin/bash',<br>
+home => '/var/tmp'<br>
+}</code></div>
+    <ul class="options-list">
+        <label class="option-item"><li><input type="radio" name="found_q4" value="A"> A. Puppet</li></label>
+        <label class="option-item"><li><input type="radio" name="found_q4" value="B"> B. Ruby</li></label>
+        <label class="option-item"><li><input type="radio" name="found_q4" value="C"> C. Python</li></label>
+        <label class="option-item"><li><input type="radio" name="found_q4" value="D"> D. C#</li></label>
+    </ul>
+</div>
+
+<!-- Question 5 -->
+<div class="question" data-qtype="single" data-correct="D">
+    <div class="question-title">5. How are the connections made between devices in the spine-leaf architecture of Cisco ACI?</div>
+    <ul class="options-list">
+        <label class="option-item"><li><input type="radio" name="found_q5_alt" value="A"> A. Each leaf device connects to every other leaf device.</li></label>
+        <label class="option-item"><li><input type="radio" name="found_q5_alt" value="B"> B. Each spine device connects to every other spine device.</li></label>
+        <label class="option-item"><li><input type="radio" name="found_q5_alt" value="C"> C. Exactly one spine device connects to exactly one leaf device.</li></label>
+        <label class="option-item"><li><input type="radio" name="found_q5_alt" value="D"> D. Each leaf device connects to every spine device.</li></label>
+    </ul>
+</div>
+
+<!-- Question 6 -->
+<div class="question" data-qtype="single" data-correct="D">
+    <div class="question-title">6. Examine the configuration shown here. Why is this configuration producing an error when pasted into the CLI?</br>
+<code>Current configuration : 2945 bytes</br>
+!</br>
+...</br>
+hostname Router-A</br>
+!</br>
+...</br>
+!</br>
+interface GigabitEthernet0/0</br>
+no ip address</br>
+shutdown</br>
+duplex auto</br>
+speed auto</br>
+media-type rj45</br>
+!</br>
+interface GigabitEthernet0/1</br>
+ip address 172.16.1.64 255.255.255.224</br>
+duplex auto</br>
+speed auto</br>
+media-type rj45</br>
+!</br>
+ip forward-protocol nd</br>
+! !</br>
+no ip http server</br>
+no ip http secure-server</br>
+ip route 10.10.10.0 255.255.255.0 172.16.1.2</br>
+! ! !</br>
+access-list 101 permit ip 10.10.0.0 0.0.255.255 any</br>
+access-list 101 deny ip host 10.10.10.1 any</br>
+access-list 101 deny ip any any log</br>
+!</br>
+...</br>
+!
+end</code></div>
+    <ul class="options-list">
+        <label class="option-item"><li><input type="radio" name="found_q6_alt" value="A"> A. There is no enable password set.</li></label>
+        <label class="option-item"><li><input type="radio" name="found_q6_alt" value="B"> B. The hostname is not legal.</li></label>
+        <label class="option-item"><li><input type="radio" name="found_q6_alt" value="C"> C. The hostname contains an invalid character.</li></label>
+        <label class="option-item"><li><input type="radio" name="found_q6_alt" value="D"> D. There is a bad IP address and mask combination.</li></label>
+        <label class="option-item"><li><input type="radio" name="found_q6_alt" value="E"> E. The second entry of ACL 101 will in effect not deny anything more than the next ACE</li></label>
+    </ul>
+</div>
+
+
+<!-- Question 7 -->
+<div class="question" data-qtype="single" data-correct="A">
+    <div class="question-title">7. What information for a wireless network can you choose not to broadcast?</div>
+    <ul class="options-list">
+        <label class="option-item"><li><input type="radio" name="found_q7_alt" value="A"> A. SSID</li></label>
+        <label class="option-item"><li><input type="radio" name="found_q7_alt" value="B"> B. The AP’s MAC address</li></label>
+        <label class="option-item"><li><input type="radio" name="found_q7_alt" value="C"> C. Type</li></label>
+        <label class="option-item"><li><input type="radio" name="found_q7_alt" value="D"> D. Version</li></label>
+    </ul>
+</div>
+
+<!-- Question 8 -->
+<div class="question" data-qtype="single" data-correct="A">
+    <div class="question-title">8. What QoS technology is often used for congestion management in VoIP environments?</div>
+    <ul class="options-list">
+        <label class="option-item"><li><input type="radio" name="found_q8_alt" value="A"> A. LLQ</li></label>
+        <label class="option-item"><li><input type="radio" name="found_q8_alt" value="B"> B. CBWFQ</li></label>
+        <label class="option-item"><li><input type="radio" name="found_q8_alt" value="C"> C. WFQ</li></label>
+        <label class="option-item"><li><input type="radio" name="found_q8_alt" value="D"> D. FIFO</li></label>
+    </ul>
+</div>
+
+<!-- Question 9 -->
+<div class="question" data-qtype="single" data-correct="D">
+    <div class="question-title">9. What is smaller and more efficient than a virtual machine (VM)?</div>
+    <ul class="options-list">
+        <label class="option-item"><li><input type="radio" name="found_q9_alt" value="A"> A. Bucket</li></label>
+        <label class="option-item"><li><input type="radio" name="found_q9_alt" value="B"> B. Cluster node</li></label>
+        <label class="option-item"><li><input type="radio" name="found_q9_alt" value="C"> C. API</li></label>
+        <label class="option-item"><li><input type="radio" name="found_q9_alt" value="D"> D. Container</li></label>
+    </ul>
+</div>
+
+
+<!-- Question 11 -->
+<div class="question" data-qtype="single" data-correct="B">
+    <div class="question-title">11. Which RSTP port role functions to provide a fast converging replacement for the current root port?</div>
+    <ul class="options-list">
+        <label class="option-item"><li><input type="radio" name="found_q11_alt" value="A"> A. Disabled</li></label>
+        <label class="option-item"><li><input type="radio" name="found_q11_alt" value="B"> B. Alternate</li></label>
+        <label class="option-item"><li><input type="radio" name="found_q11_alt" value="C"> C. Backup</li></label>
+        <label class="option-item"><li><input type="radio" name="found_q11_alt" value="D"> D. Designated</li></label>
+    </ul>
+</div>
+<!-- Question 12 (Alternative ou Suite) -->
+<div class="question" data-qtype="multiple">
+    <div class="question-title">Map the layers on the left to the protocols on the right. Note that not all layers are used, and some layers may be used more than once.
+
+Layers: Application, Presentation, Session, Transport, Network/Internet, Datalink, Physical</div>
+    <ul class="options-list">
+        <label class="option-item"><li><strong>SMTP:</strong> Application Layer</li></label>
+        <label class="option-item"><li><strong>TCP:</strong> Transport Layer</li></label>
+        <label class="option-item"><li><strong>IP:</strong> Network/Internet Layer</li></label>
+        <label class="option-item"><li><strong>CDP:</strong> Datalink Layer</li></label>
+        <label class="option-item"><li><strong>PPP:</strong> Datalink Layer</li></label>
+        <label class="option-item"><li><strong>Serial:</strong> Physical Layer</li></label>
+    </ul>
+</div>
+
+<!-- Question 13 -->
+<div class="question" data-qtype="single" data-correct="D">
+    <div class="question-title">13. What Cisco wireless controller feature simplifies controller configuration by no longer requiring the setup of primary and secondary ports for each interface?</div>
+    <ul class="options-list">
+        <label class="option-item"><li><input type="radio" name="found_q13_alt" value="A"> A. RSTP</li></label>
+        <label class="option-item"><li><input type="radio" name="found_q13_alt" value="B"> B. SNMP</li></label>
+        <label class="option-item"><li><input type="radio" name="found_q13_alt" value="C"> C. VTP</li></label>
+        <label class="option-item"><li><input type="radio" name="found_q13_alt" value="D"> D. LAG</li></label>
+    </ul>
+</div>
+
+<!-- Question 14 -->
+<div class="question" data-qtype="single" data-correct="B">
+    <div class="question-title">14. What transport layer protocol provides sequencing and synchronization?</div>
+    <ul class="options-list">
+        <label class="option-item"><li><input type="radio" name="found_q14_alt" value="A"> A. HTTP</li></label>
+        <label class="option-item"><li><input type="radio" name="found_q14_alt" value="B"> B. TCP</li></label>
+        <label class="option-item"><li><input type="radio" name="found_q14_alt" value="C"> C. ICMP</li></label>
+        <label class="option-item"><li><input type="radio" name="found_q14_alt" value="D"> D. UDP</li></label>
+    </ul>
+</div>
+
+<!-- Question 15 -->
+<div class="question" data-qtype="single" data-correct="B">
+    <div class="question-title">15. What device protects “internal” networks from “external” networks?</div>
+    <ul class="options-list">
+        <label class="option-item"><li><input type="radio" name="found_q15_alt" value="A"> A. WLC</li></label>
+        <label class="option-item"><li><input type="radio" name="found_q15_alt" value="B"> B. Firewall</li></label>
+        <label class="option-item"><li><input type="radio" name="found_q15_alt" value="C"> C. AP</li></label>
+        <label class="option-item"><li><input type="radio" name="found_q15_alt" value="D"> D. Layer 2 switch</li></label>
+    </ul>
+</div>
+
+<!-- Question 16 -->
+<div class="question" data-qtype="single" data-correct="A">
+    <div class="question-title">16. What layer of the classic Cisco network model is typically not collapsed in a simplified two-layer design?</div>
+    <ul class="options-list">
+        <label class="option-item"><li><input type="radio" name="found_q16_alt" value="A"> A. Access</li></label>
+        <label class="option-item"><li><input type="radio" name="found_q16_alt" value="B"> B. Internet</li></label>
+        <label class="option-item"><li><input type="radio" name="found_q16_alt" value="C"> C. Core</li></label>
+        <label class="option-item"><li><input type="radio" name="found_q16_alt" value="D"> D. Distribution</li></label>
+    </ul>
+</div>
+
+<!-- Question 17 -->
+<div class="question" data-qtype="single" data-correct="B">
+    <div class="question-title">17. You are examining the interfaces on a Cisco WLAN controller. You observe an interface named Students-VLAN. What is most likely the type of this interface?</div>
+    <ul class="options-list">
+        <label class="option-item"><li><input type="radio" name="found_q17_alt" value="A"> A. Service port interface</li></label>
+        <label class="option-item"><li><input type="radio" name="found_q17_alt" value="B"> B. User-defined dynamic interface</li></label>
+        <label class="option-item"><li><input type="radio" name="found_q17_alt" value="C"> C. Management interface</li></label>
+        <label class="option-item"><li><input type="radio" name="found_q17_alt" value="D"> D. AP-Manager interface</li></label>
+    </ul>
+</div>
+
+<!-- Question 18 -->
+<div class="question" data-qtype="single" data-correct="A">
+    <div class="question-title">18. What is the standard maximum frame size in a typical Ethernet network (in bytes)?</div>
+    <ul class="options-list">
+        <label class="option-item"><li><input type="radio" name="found_q18_alt" value="A"> A. 1500</li></label>
+        <label class="option-item"><li><input type="radio" name="found_q18_alt" value="B"> B. 1600</li></label>
+        <label class="option-item"><li><input type="radio" name="found_q18_alt" value="C"> C. 1900</li></label>
+        <label class="option-item"><li><input type="radio" name="found_q18_alt" value="D"> D. 9000</li></label>
+    </ul>
+</div>
+
+<!-- Question 20 -->
+<div class="question" data-qtype="single" data-correct="A">
+    <div class="question-title">20. Which statement about PortFast on Cisco switches is incorrect?</div>
+    <ul class="options-list">
+        <label class="option-item"><li><input type="radio" name="found_q20_alt" value="A"> A. PortFast is used exclusively on trunk ports.</li></label>
+        <label class="option-item"><li><input type="radio" name="found_q20_alt" value="B"> B. PortFast speeds convergence.</li></label>
+        <label class="option-item"><li><input type="radio" name="found_q20_alt" value="C"> C. PortFast is supported in STP and RSTP.</li></label>
+        <label class="option-item"><li><input type="radio" name="found_q20_alt" value="D"> D. PortFast is designed for use on edge ports.</li></label>
+    </ul>
+</div>
+
+<!-- Question 21 -->
+<div class="question" data-qtype="single" data-correct="B">
+    <div class="question-title">21. What technology is used to allow a switch port to carry the traffic of multiple data VLANs from one device to another in a Cisco network?</div>
+    <ul class="options-list">
+        <label class="option-item"><li><input type="radio" name="found_q21_alt" value="A"> A. VLAN hopping</li></label>
+        <label class="option-item"><li><input type="radio" name="found_q21_alt" value="B"> B. Trunking</li></label>
+        <label class="option-item"><li><input type="radio" name="found_q21_alt" value="C"> C. Port security</li></label>
+        <label class="option-item"><li><input type="radio" name="found_q21_alt" value="D"> D. VTP</li></label>
+    </ul>
+</div>
+
+<!-- Question 22 -->
+<div class="question" data-qtype="single" data-correct="B">
+    <div class="question-title">22. Examine the following MAC addresses on two switches:<br>
+<code>SwitchA: c001.3412.9301<br>
+SwitchB: 0019.e728.8101</code><br>
+In a tiny network with only these two switches, which switch becomes the root bridge if the default STP priority values are in place?</div>
+    <ul class="options-list">
+        <label class="option-item"><li><input type="radio" name="found_q22_alt2" value="A"> A. SwitchA</li></label>
+        <label class="option-item"><li><input type="radio" name="found_q22_alt2" value="B"> B. SwitchB</li></label>
+        <label class="option-item"><li><input type="radio" name="found_q22_alt2" value="C"> C. Neither of these switches</li></label>
+        <label class="option-item"><li><input type="radio" name="found_q22_alt2" value="D"> D. Both devices</li></label>
+    </ul>
+</div>
+
+<!-- Question 23 -->
+<div class="question" data-qtype="single" data-correct="C">
+    <div class="question-title">23. What port security approach is considered a mix of dynamic and static configuration?</div>
+    <ul class="options-list">
+        <label class="option-item"><li><input type="radio" name="found_q23_alt2" value="A"> A. Trunking</li></label>
+        <label class="option-item"><li><input type="radio" name="found_q23_alt2" value="B"> B. Violation null</li></label>
+        <label class="option-item"><li><input type="radio" name="found_q23_alt2" value="C"> C. Sticky learning</li></label>
+        <label class="option-item"><li><input type="radio" name="found_q23_alt2" value="D"> D. Blocked learning</li></label>
+    </ul>
+</div>
+
+<!-- Question 24 -->
+<div class="question" data-qtype="single" data-correct="D">
+    <div class="question-title">24. Your junior administrator is examining the routing table on a Cisco router and asks you what is the meaning of the D she sees in routing table entries. What does this indicate?</div>
+    <ul class="options-list">
+        <label class="option-item"><li><input type="radio" name="found_q24_alt2" value="A"> A. OSPF</li></label>
+        <label class="option-item"><li><input type="radio" name="found_q24_alt2" value="B"> B. BGP</li></label>
+        <label class="option-item"><li><input type="radio" name="found_q24_alt2" value="C"> C. RIP</li></label>
+        <label class="option-item"><li><input type="radio" name="found_q24_alt2" value="D"> D. EIGRP</li></label>
+    </ul>
+</div>
+
+<!-- Question 25 -->
+<div class="question" data-qtype="single" data-correct="A">
+    <div class="question-title">25. What prefix is reserved for IPv6 link-local addresses?</div>
+    <ul class="options-list">
+        <label class="option-item"><li><input type="radio" name="found_q25_alt2" value="A"> A. fe80::/10</li></label>
+        <label class="option-item"><li><input type="radio" name="found_q25_alt2" value="B"> B. fec0::/10</li></label>
+        <label class="option-item"><li><input type="radio" name="found_q25_alt2" value="C"> C. fe80::/8</li></label>
+        <label class="option-item"><li><input type="radio" name="found_q25_alt2" value="D"> D. fec0::/8</li></label>
+    </ul>
+</div>
+
+<!-- Question 26 -->
+<div class="question" data-qtype="single" data-correct="C">
+    <div class="question-title">26. Examine the command shown here. What is the purpose of the last argument in this command (121)?<br>
+ip route 10.10.10.0 255.255.255.0 172.16.1.1 121</div>
+    <ul class="options-list">
+        <label class="option-item"><li><input type="radio" name="found_q26_alt2" value="A"> A. This is a sequence number.</li></label>
+        <label class="option-item"><li><input type="radio" name="found_q26_alt2" value="B"> B. This is the metric value for the route entry.</li></label>
+        <label class="option-item"><li><input type="radio" name="found_q26_alt2" value="C"> C. This is an administrative distance value to create a floating static route.</li></label>
+        <label class="option-item"><li><input type="radio" name="found_q26_alt2" value="D"> D. This is a weight value.</li></label>
+    </ul>
+</div>
+
+<!-- Question 27 -->
+<div class="question" data-qtype="single" data-correct="B">
+    <div class="question-title">27. Which of the following is used by an IPv6 multicast address?</div>
+    <ul class="options-list">
+        <label class="option-item"><li><input type="radio" name="found_q27_alt2" value="A"> A. f080::/10</li></label>
+        <label class="option-item"><li><input type="radio" name="found_q27_alt2" value="B"> B. ff00::/8</li></label>
+        <label class="option-item"><li><input type="radio" name="found_q27_alt2" value="C"> C. fc00::/8</li></label>
+        <label class="option-item"><li><input type="radio" name="found_q27_alt2" value="D"> D. f008::/10</li></label>
+    </ul>
+</div>
+
+<!-- Question 28 -->
+<div class="question" data-qtype="single" data-correct="D">
+    <div class="question-title">28. What networking device provides instructions to APs?</div>
+    <ul class="options-list">
+        <label class="option-item"><li><input type="radio" name="found_q28_alt2" value="A"> A. Router</li></label>
+        <label class="option-item"><li><input type="radio" name="found_q28_alt2" value="B"> B. Firewall</li></label>
+        <label class="option-item"><li><input type="radio" name="found_q28_alt2" value="C"> C. Switch</li></label>
+        <label class="option-item"><li><input type="radio" name="found_q28_alt2" value="D"> D. WLC</li></label>
+    </ul>
+</div>
+
+<!-- Question 29 -->
+<div class="question" data-qtype="single" data-correct="A">
+    <div class="question-title">29. Which of the following does not need to match when configuring OSPF version 2 peering?</div>
+    <ul class="options-list">
+        <label class="option-item"><li><input type="radio" name="found_q29_alt2" value="A"> A. The local process ID</li></label>
+        <label class="option-item"><li><input type="radio" name="found_q29_alt2" value="B"> B. The hello and dead timers</li></label>
+        <label class="option-item"><li><input type="radio" name="found_q29_alt2" value="C"> C. The area ID</li></label>
+        <label class="option-item"><li><input type="radio" name="found_q29_alt2" value="D"> D. Authentication</li></label>
+    </ul>
+</div>
+<!-- Question 30 -->
+<div class="question" data-qtype="single" data-correct="C">
+    <div class="question-title">30. What type of modern computer threat involves the use of zombies or botnets?</div>
+    <ul class="options-list">
+        <label class="option-item"><li><input type="radio" name="found_q30_alt2" value="A"> A. Reconnaissance</li></label>
+        <label class="option-item"><li><input type="radio" name="found_q30_alt2" value="B"> B. Man-in-the-middle attack</li></label>
+        <label class="option-item"><li><input type="radio" name="found_q30_alt2" value="C"> C. DDoS attack</li></label>
+        <label class="option-item"><li><input type="radio" name="found_q30_alt2" value="D"> D. Trojan horse</li></label>
+    </ul>
+</div>
+
+<!-- Question 33 -->
+<div class="question" data-qtype="single" data-correct="B">
+    <div class="question-title">33. After identification has been accomplished with a DDoS attack, what is typically the next step in mitigation?</div>
+    <ul class="options-list">
+        <label class="option-item"><li><input type="radio" name="found_q33_alt2" value="A"> A. Forwarding</li></label>
+        <label class="option-item"><li><input type="radio" name="found_q33_alt2" value="B"> B. Filtering</li></label>
+        <label class="option-item"><li><input type="radio" name="found_q33_alt2" value="C"> C. Monitoring</li></label>
+        <label class="option-item"><li><input type="radio" name="found_q33_alt2" value="D"> D. Redirection</li></label>
+    </ul>
+</div>
+
+<!-- Question 34 -->
+<div class="question" data-qtype="single" data-correct="C">
+    <div class="question-title">34. Which of the following is essentially a standards-based version of HSRP?</div>
+    <ul class="options-list">
+        <label class="option-item"><li><input type="radio" name="found_q34_alt2" value="A"> A. OSPF</li></label>
+        <label class="option-item"><li><input type="radio" name="found_q34_alt2" value="B"> B. SNMP</li></label>
+        <label class="option-item"><li><input type="radio" name="found_q34_alt2" value="C"> C. VRRP</li></label>
+        <label class="option-item"><li><input type="radio" name="found_q34_alt2" value="D"> D. GLBP</li></label>
+    </ul>
+</div>
+
+<!-- Question 36 -->
+<!-- Question 36 -->
+<div class="question" data-qtype="single" data-correct="B">
+    <div class="question-title">36. Your junior admin notes that when he just performed a ping, one of the packets failed. What is the most likely cause of the following results?<br>
+<code>Router1# ping 10.255.0.126<br>
+Type escape sequence to abort.<br>
+Sending 5, 100-byte ICMP Echos to 10.255.0.126, timeout is 2 seconds:<br>
+.!!!! <br>
+Success rate is 80 percent (4/5), round-trip min/avg/max = 35/72/76 ms</code></div>
+    <ul class="options-list">
+        <label class="option-item"><li><input type="radio" name="found_q36_alt2" value="A"> A. Load balancing, with one of the next hops being unavailable</li></label>
+        <label class="option-item"><li><input type="radio" name="found_q36_alt2" value="B"> B. ARP resolution</li></label>
+        <label class="option-item"><li><input type="radio" name="found_q36_alt2" value="C"> C. Half-duplex operation</li></label>
+        <label class="option-item"><li><input type="radio" name="found_q36_alt2" value="D"> D. 10 Mbps being used instead of Fast Ethernet or Gigabit Ethernet</li></label>
+    </ul>
+</div>
+
+<!-- Question 38 -->
+<div class="question" data-qtype="single" data-correct="A">
+    <div class="question-title">38. Given the following address and mask 172.16.10.1 255.255.248.0, what is the broadcast address for the subnet?</div>
+    <ul class="options-list">
+        <label class="option-item"><li><input type="radio" name="found_q38_alt2" value="A"> A. 172.16.15.255</li></label>
+        <label class="option-item"><li><input type="radio" name="found_q38_alt2" value="B"> B. 172.16.8.0</li></label>
+        <label class="option-item"><li><input type="radio" name="found_q38_alt2" value="C"> C. 172.16.16.255</li></label>
+        <label class="option-item"><li><input type="radio" name="found_q38_alt2" value="D"> D. 172.16.255.255</li></label>
+        <label class="option-item"><li><input type="radio" name="found_q38_alt2" value="E"> E. 172.16.10.255</li></label>
+    </ul>
+</div>
+
+<!-- Question 39 -->
+<div class="question" data-qtype="single" data-correct="A">
+    <div class="question-title">39. What is the authentication method used in many RADIUS environments today?</div>
+    <ul class="options-list">
+        <label class="option-item"><li><input type="radio" name="found_q39_alt3" value="A"> A. EAP</li></label>
+        <label class="option-item"><li><input type="radio" name="found_q39_alt3" value="B"> B. PAP</li></label>
+        <label class="option-item"><li><input type="radio" name="found_q39_alt3" value="C"> C. Telnet</li></label>
+        <label class="option-item"><li><input type="radio" name="found_q39_alt3" value="D"> D. MD5</li></label>
+    </ul>
+</div>
+
+<!-- Question 40 -->
+<div class="question" data-qtype="single" data-correct="D">
+    <div class="question-title">40. What is the term for an API that communicates from a network management station to the SDN controller?</div>
+    <ul class="options-list">
+        <label class="option-item"><li><input type="radio" name="found_q40_alt2" value="A"> A. West</li></label>
+        <label class="option-item"><li><input type="radio" name="found_q40_alt2" value="B"> B. East</li></label>
+        <label class="option-item"><li><input type="radio" name="found_q40_alt2" value="C"> C. Southbound</li></label>
+        <label class="option-item"><li><input type="radio" name="found_q40_alt2" value="D"> D. Northbound</li></label>
+    </ul>
+</div>
+
+<!-- Question 41 -->
+<div class="question" data-qtype="single" data-correct="C">
+    <div class="question-title">41. What is the purpose of the command service timestamps log datetime msec?</div>
+    <ul class="options-list">
+        <label class="option-item"><li><input type="radio" name="found_q41_alt2" value="A"> A. To prevent attackers from manipulating the time in syslog messages</li></label>
+        <label class="option-item"><li><input type="radio" name="found_q41_alt2" value="B"> B. Not applicable as this command is not valid</li></label>
+        <label class="option-item"><li><input type="radio" name="found_q41_alt2" value="C"> C. To mark syslog messages with the data and time, including the milliseconds</li></label>
+        <label class="option-item"><li><input type="radio" name="found_q41_alt2" value="D"> D. To indicate the time of transference for syslog messages to the server</li></label>
+    </ul>
+</div>
+
+<!-- Question 42 -->
+<div class="question" data-qtype="single" data-correct="A">
+    <div class="question-title">42. What command does a client use to enable stateless autoconfiguration of IPv6 address information on an interface?</div>
+    <ul class="options-list">
+        <label class="option-item"><li><input type="radio" name="found_q42_alt2" value="A"> A. ipv6 address autoconfig</li></label>
+        <label class="option-item"><li><input type="radio" name="found_q42_alt2" value="B"> B. ipv6 address dhcp</li></label>
+        <label class="option-item"><li><input type="radio" name="found_q42_alt2" value="C"> C. ipv6 address enable</li></label>
+        <label class="option-item"><li><input type="radio" name="found_q42_alt2" value="D"> D. ipv6 enable</li></label>
+    </ul>
+</div>
+
+
+<!-- Question 46 -->
+<div class="question" data-qtype="multiple" data-correct="A,B">
+    <div class="question-title">46. A host runs the command ipconfig on the local system. The output is as follows:<br>
+<code>Ethernet adapter:<br>
+Connection-specific DNS Suffix . :<br>
+IPv4 Address. . . . . . . . . . . : 172.18.62.255<br>
+Subnet Mask . . . . . . . . . . . : 255.255.248.0<br>
+Default Gateway . . . . . . . . . : 172.18.63.254</code><br>
+Which of the following are true? (Choose two.)</div>
+    <ul class="options-list">
+        <label class="option-item"><li><input type="checkbox" name="found_q46_alt3" value="A"> A. The broadcast address for the host’s subnet is 172.18.71.255.</li></label>
+        <label class="option-item"><li><input type="checkbox" name="found_q46_alt3" value="B"> B. The host is attached to a subnet of a Class B private network.</li></label>
+        <label class="option-item"><li><input type="checkbox" name="found_q46_alt3" value="C"> C. The subnet the host is connected to can support up to 2048 hosts.</li></label>
+        <label class="option-item"><li><input type="checkbox" name="found_q46_alt3" value="D"> D. The host with IP address 172.18.64.5 would be on the same network as the host in the question.</li></label>
+        <label class="option-item"><li><input type="checkbox" name="found_q46_alt3" value="E"> E. The host address is on the 172.18.56.0/21 network.</li></label>
+    </ul>
+</div>
+
+<!-- Question 47 -->
+<div class="question" data-qtype="multiple" data-correct="A,C,F">
+    <div class="question-title">47. Which of the following are valid host addresses when using the mask 255.255.248.0? (Choose three.)</div>
+    <ul class="options-list">
+        <label class="option-item"><li><input type="checkbox" name="found_q47_alt3" value="A"> A. 34.45.56.0</li></label>
+        <label class="option-item"><li><input type="checkbox" name="found_q47_alt3" value="B"> B. 40.50.60.0</li></label>
+        <label class="option-item"><li><input type="checkbox" name="found_q47_alt3" value="C"> C. 50.60.70.255</li></label>
+        <label class="option-item"><li><input type="checkbox" name="found_q47_alt3" value="D"> D. 51.61.71.255</li></label>
+        <label class="option-item"><li><input type="checkbox" name="found_q47_alt3" value="E"> E. 60.70.80.0</li></label>
+        <label class="option-item"><li><input type="checkbox" name="found_q47_alt3" value="F"> F. 60.70.80.255</li></label>
+    </ul>
+</div>
+
+<!-- Question 49 -->
+<div class="question" data-qtype="text">
+    <div class="question-title">49. Provide the switch configuration to meet these requirements:<br>
+        <code>
+• The user account BOB should be created with the password ToUgH1!23, which is stored using MD5.<br>
+• Telnet should be disabled on the switch.<br>
+• SSHv2 should be enabled on the switch.<br>
+• The local user accounts should be used to authenticate on the vty lines.<br>
+• Existing and future plaintext passwords should be encrypted.<br>
+• The password to get into privileged mode should be iTsMe@HeRe$, and it should be stored using MD5.<br>
+• The management interface should use the default VLAN and have the IP address 10.20.30.75/27.<br>
+• The default gateway should be set to 10.20.30.94.</code></div>
+    <div class="text-answer-container" style="padding: 10px 14px;">
+        <textarea name="found_q49_alt3" rows="12" style="width: 100%; font-family: monospace; padding: 10px; border-radius: 6px; border: 1px solid #dadce0;" placeholder="service password-encryption
+username BOB secret ToUgH1!23
+enable secret iTsMe@HeRe$
+ip domain-name cisco.com (ou tout autre nom requis pour générer la clé)
+crypto key generate rsa (suivi de la taille, ex: 1024)
+ip ssh version 2
+interface vlan 1
+ ip address 10.20.30.75 255.255.255.224
+ no shutdown
+ip default-gateway 10.20.30.94
+line vty 0 4 (ou 0 15)
+ login local
+ transport input ssh"></textarea>
+    </div>
+    
+</div>
+
+
+<!-- Question 50 -->
+<div class="question" data-qtype="single" data-correct="D">
+    <div class="question-title">50. CSMA/CD technology is critical for what type of Ethernet network?</div>
+    <ul class="options-list">
+        <label class="option-item"><li><input type="radio" name="found_q50_alt2" value="A"> A. Full mesh</li></label>
+        <label class="option-item"><li><input type="radio" name="found_q50_alt2" value="B"> B. Partial mesh</li></label>
+        <label class="option-item"><li><input type="radio" name="found_q50_alt2" value="C"> C. Star</li></label>
+        <label class="option-item"><li><input type="radio" name="found_q50_alt2" value="D"> D. Half-duplex</li></label>
+    </ul>
+</div>
+
+
+<!-- Question 52 -->
+<div class="question" data-qtype="single" data-correct="C">
+    <div class="question-title">52. How is CDP carried on the network?</div>
+    <ul class="options-list">
+        <label class="option-item"><li><input type="radio" name="found_q52_alt3" value="A"> A. Using 802.1Q messages</li></label>
+        <label class="option-item"><li><input type="radio" name="found_q52_alt3" value="B"> B. Using VTP messages</li></label>
+        <label class="option-item"><li><input type="radio" name="found_q52_alt3" value="C"> C. Using Layer 2</li></label>
+        <label class="option-item"><li><input type="radio" name="found_q52_alt3" value="D"> D. Using Layer 1</li></label>
+    </ul>
+</div>
+
+<!-- Question 53 -->
+<div class="question" data-qtype="single" data-correct="D">
+    <div class="question-title">53. What is the default administrative distance of iBGP?</div>
+    <ul class="options-list">
+        <label class="option-item"><li><input type="radio" name="found_q53_alt3" value="A"> A. 20</li></label>
+        <label class="option-item"><li><input type="radio" name="found_q53_alt3" value="B"> B. 90</li></label>
+        <label class="option-item"><li><input type="radio" name="found_q53_alt3" value="C"> C. 120</li></label>
+        <label class="option-item"><li><input type="radio" name="found_q53_alt3" value="D"> D. 200</li></label>
+    </ul>
+</div>
+
+<!-- Question 54 -->
+<div class="question" data-qtype="multiple" data-correct="A,D">
+    <div class="question-title">54. What two options exist for the next-hop information in a static route? (Choose two.)</div>
+    <ul class="options-list">
+        <label class="option-item"><li><input type="checkbox" name="found_q54_alt3" value="A"> A. Specifying the next-hop IP address</li></label>
+        <label class="option-item"><li><input type="checkbox" name="found_q54_alt3" value="B"> B. Specifying the next-hop MAC address</li></label>
+        <label class="option-item"><li><input type="checkbox" name="found_q54_alt3" value="C"> C. Specifying the next-hop CDP ID</li></label>
+        <label class="option-item"><li><input type="checkbox" name="found_q54_alt3" value="D"> D. Specifying the exit interface</li></label>
+    </ul>
+</div>
+
+<!-- Question 55 -->
+<div class="question" data-qtype="single" data-correct="B">
+    <div class="question-title">55. What is the default lease duration for a Cisco DHCP server?</div>
+    <ul class="options-list">
+        <label class="option-item"><li><input type="radio" name="found_q55_alt3" value="A"> A. One hour</li></label>
+        <label class="option-item"><li><input type="radio" name="found_q55_alt3" value="B"> B. One day</li></label>
+        <label class="option-item"><li><input type="radio" name="found_q55_alt3" value="C"> C. One week</li></label>
+        <label class="option-item"><li><input type="radio" name="found_q55_alt3" value="D"> D. One month</li></label>
+    </ul>
+</div>
+
+<!-- Question 56 -->
+<div class="question" data-qtype="single" data-correct="B">
+    <div class="question-title">56. How do you configure a Cisco router to use its internal clock as the reference time source and then become an NTP server?</div>
+    <ul class="options-list">
+        <label class="option-item"><li><input type="radio" name="found_q56_alt3" value="A"> A. Use the ntp server command.</li></label>
+        <label class="option-item"><li><input type="radio" name="found_q56_alt3" value="B"> B. Use the ntp master command.</li></label>
+        <label class="option-item"><li><input type="radio" name="found_q56_alt3" value="C"> C. Use the ntp source command.</li></label>
+        <label class="option-item"><li><input type="radio" name="found_q56_alt3" value="D"> D. Use the ntp clock command</li></label>
+    </ul>
+</div>
+
+<!-- Question 57 -->
+<div class="question" data-qtype="single" data-correct="B">
+    <div class="question-title">57. What is the default privilege level for a local user account created with the username command?</div>
+    <ul class="options-list">
+        <label class="option-item"><li><input type="radio" name="found_q57_alt2" value="A"> A. 0</li></label>
+        <label class="option-item"><li><input type="radio" name="found_q57_alt2" value="B"> B. 1</li></label>
+        <label class="option-item"><li><input type="radio" name="found_q57_alt2" value="C"> C. 8</li></label>
+        <label class="option-item"><li><input type="radio" name="found_q57_alt2" value="D"> D. 15</li></label>
+    </ul>
+</div>
+
+<!-- Question 58 -->
+<div class="question" data-qtype="single" data-correct="C">
+    <div class="question-title">58. What vty line command causes the local username database to be checked for remote access?</div>
+    <ul class="options-list">
+        <label class="option-item"><li><input type="radio" name="found_q58_alt3" value="A"> A. login</li></label>
+        <label class="option-item"><li><input type="radio" name="found_q58_alt3" value="B"> B. local</li></label>
+        <label class="option-item"><li><input type="radio" name="found_q58_alt3" value="C"> C. login local</li></label>
+        <label class="option-item"><li><input type="radio" name="found_q58_alt3" value="D"> D. aaa login local</li></label>
+    </ul>
+</div>
+
+<!-- Question 59 -->
+<div class="question" data-qtype="text">
+    <div class="question-title">59. HANDS-ON SIMULATION QUESTION 4</div>
+    <div class="text-answer-container" style="padding: 10px 14px;">
+        <textarea name="found_q59_sim" rows="8" style="width: 100%; font-family: monospace; padding: 10px; border-radius: 6px; border: 1px solid #dadce0;" placeholder="Saisissez les commandes de la simulation ici..."></textarea>
+    </div>
+</div>
+
+<!-- Question 60 -->
+<div class="question" data-qtype="single" data-correct="A">
+    <div class="question-title">60. What component does Ansible use to gather plays that perform tasks on a network?</div>
+    <ul class="options-list">
+        <label class="option-item"><li><input type="radio" name="found_q60_alt" value="A"> A. Playbook</li></label>
+        <label class="option-item"><li><input type="radio" name="found_q60_alt" value="B"> B. Inventory</li></label>
+        <label class="option-item"><li><input type="radio" name="found_q60_alt" value="C"> C. Cookbook</li></label>
+        <label class="option-item"><li><input type="radio" name="found_q60_alt" value="D"> D. Runbook</li></label>
+    </ul>
+</div>
+
+
+
+
+ <button type="button" class="btn-submit" onclick="calculerScore()">Soumettre le test</button>
+    </form>
+
+    <div id="result"></div>
+</div>
+
+
+
+<script>
+
+
+document.addEventListener('DOMContentLoaded', () => {
+    const questions = document.querySelectorAll('.question');
+    
+    // 1. CRÉATION DU CHRONOMÈTRE DYNAMIQUE
+    const chronoDiv = document.createElement('div');
+    chronoDiv.id = 'chrono-dynamique';
+    chronoDiv.style.position = 'fixed';
+    chronoDiv.style.top = '10px';
+    chronoDiv.style.left = '10px';
+    chronoDiv.style.padding = '10px 15px';
+    chronoDiv.style.background = '#007BFF';
+    chronoDiv.style.color = '#fff';
+    chronoDiv.style.borderRadius = '5px';
+    chronoDiv.style.fontWeight = 'bold';
+    chronoDiv.style.zIndex = '1000';
+    chronoDiv.innerText = 'Temps : 00:00';
+    document.body.appendChild(chronoDiv);
+
+    let secondesEcoulees = 0; 
+    const chronoInterval = setInterval(() => {
+        secondesEcoulees++;
+        let minutes = Math.floor(secondesEcoulees / 60);
+        let secondes = secondesEcoulees % 60;
+        
+        let affichageMin = minutes < 10 ? '0' + minutes : minutes;
+        let affichageSec = secondes < 10 ? '0' + secondes : secondes;
+        
+        chronoDiv.innerText = `Temps : ${affichageMin}:${affichageSec}`;
+    }, 1000);
+
+    // 2. CRÉATION DU SCORE DYNAMIQUE
+    const scoreDiv = document.createElement('div');
+    scoreDiv.id = 'score-dynamique';
+    scoreDiv.style.position = 'fixed';
+    scoreDiv.style.top = '10px';
+    scoreDiv.style.right = '10px';
+    scoreDiv.style.padding = '10px 15px';
+    scoreDiv.style.background = '#333';
+    scoreDiv.style.color = '#fff';
+    scoreDiv.style.borderRadius = '5px';
+    scoreDiv.style.fontWeight = 'bold';
+    scoreDiv.style.zIndex = '1000';
+    scoreDiv.innerText = 'Score : 0% (0 / ' + questions.length + ')';
+    document.body.appendChild(scoreDiv);
+
+    questions.forEach((question) => {
+        const inputs = question.querySelectorAll('input');
+        
+        inputs.forEach(input => {
+            input.addEventListener('change', () => {
+                const qType = question.getAttribute('data-qtype');
+                const correctAnswerAttr = question.getAttribute('data-correct');
+                const correctAnswers = correctAnswerAttr.split(','); 
+                
+                const totalChecked = question.querySelectorAll('input:checked').length;
+
+                if (qType === 'multiple') {
+                    if (totalChecked === correctAnswers.length) {
+                        validerQuestion(question, correctAnswers, inputs);
+                    } else {
+                        effacerStyles(inputs);
+                    }
+                } else if (qType === 'single') {
+                    validerQuestion(question, correctAnswers, inputs);
+                }
+                
+                actualiserScore(); 
+            });
+        });
+    });
+
+    function actualiserScore() {
+        const allQuestions = document.querySelectorAll('.question');
+        let totalQuestions = allQuestions.length;
+        let questionsReussies = 0;
+        let questionsRepondues = 0;
+
+        allQuestions.forEach(question => {
+            const inputs = question.querySelectorAll('input');
+            const correctAnswerAttr = question.getAttribute('data-correct');
+            const correctAnswers = correctAnswerAttr.split(',');
+            
+            // ÉVITEMENT DES CROCHETS : On utilise item(0) à la place de [0]
+            const premierInput = inputs.item(0);
+            const estValidee = premierInput ? premierInput.disabled : false;
+
+            if (estValidee) {
+                questionsRepondues++;
+                let sansFaute = true;
+                
+                inputs.forEach(input => {
+                    const estUneBonneReponse = correctAnswers.includes(input.value);
+                    if ((estUneBonneReponse && !input.checked) || (!estUneBonneReponse && input.checked)) {
+                        sansFaute = false;
+                    }
+                });
+
+                if (sansFaute) {
+                    questionsReussies++;
+                }
+            }
+        });
+
+        let pourcentage = totalQuestions > 0 ? Math.round((questionsReussies / totalQuestions) * 100) : 0;
+        document.getElementById('score-dynamique').innerText = `Score : ${pourcentage}% (${questionsReussies} / ${totalQuestions})`;
+
+        if (questionsRepondues === totalQuestions && totalQuestions > 0) {
+            clearInterval(chronoInterval);
+            document.getElementById('chrono-dynamique').style.background = '#28a745';
+        }
+    }
+});
+
+function validerQuestion(question, correctAnswers, inputs) {
+    inputs.forEach(input => {
+        const isCorrectOption = correctAnswers.includes(input.value);
+        const optionItem = input.closest('.option-item');
+        
+        if (isCorrectOption) {
+            if (optionItem) optionItem.classList.add('correct-answer');
+        } else if (input.checked && !isCorrectOption) {
+            if (optionItem) optionItem.classList.add('wrong-answer');
+        }
+        
+        input.disabled = true;
+    });
+}
+
+function effacerStyles(inputs) {
+    inputs.forEach(input => {
+        const optionItem = input.closest('.option-item');
+        if (optionItem) {
+            optionItem.classList.remove('correct-answer', 'wrong-answer');
+        }
+    });
+}
+
+
+
+</script>
+
+
+</body>
+</html>

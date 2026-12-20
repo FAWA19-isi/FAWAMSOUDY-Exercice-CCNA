@@ -1,0 +1,1663 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QCM CCNA - Mini Test</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            background-color: #f0f2f5;
+            color: #333;
+            max-width: 800px;
+            margin: 30px auto;
+            padding: 20px;
+        }
+        .quiz-container {
+            background: #fff;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+        }
+        h1 {
+            text-align: center;
+            color: #1a73e8;
+            margin-bottom: 30px;
+        }
+        .question {
+            margin-bottom: 25px;
+            padding: 20px;
+            border-radius: 8px;
+            background-color: #fcfcfc;
+            border: 1px solid #e0e0e0;
+        }
+        .question-title {
+            font-weight: 600;
+            font-size: 1.1em;
+            margin-bottom: 15px;
+            color: #202124;
+        }
+        .options-list {
+            list-style-type: none;
+            padding: 0;
+            margin: 0;
+        }
+        .option-item {
+            display: flex;
+            align-items: flex-start;
+            padding: 10px 14px;
+            margin: 8px 0;
+            border-radius: 6px;
+            border: 1px solid #dadce0;
+            cursor: pointer;
+            transition: background-color 0.2s;
+        }
+        .option-item:hover {
+            background-color: #f8f9fa;
+        }
+        input[type="radio"] {
+            margin-top: 4px;
+            margin-right: 12px;
+            transform: scale(1.1);
+            cursor: pointer;
+        }
+        .btn-submit {
+            display: block;
+            width: 100%;
+            padding: 14px;
+            background-color: #1a73e8;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            transition: background-color 0.2s;
+        }
+        .btn-submit:hover {
+            background-color: #1557b0;
+        }
+        #result {
+            margin-top: 25px;
+            padding: 20px;
+            border-radius: 8px;
+            text-align: center;
+            font-size: 1.3em;
+            font-weight: bold;
+            display: none;
+        }
+        .success {
+            background-color: #e6f4ea;
+            color: #137333;
+            border: 1px solid #ceead6;
+        }
+        .correct-answer {
+            background-color: #e6f4ea !important;
+            border-color: #34a853 !important;
+            color: #137333;
+            font-weight: 500;
+        }
+        .wrong-answer {
+            background-color: #fce8e6 !important;
+            border-color: #ea4335 !important;
+            color: #c5221f;
+        }
+    </style>
+</head>
+<body>
+
+<div class="quiz-container">
+    <h1>FAWA MOUNOUNA SOUDY<br> CCNA - Questions Practice Exam 2</h1>
+
+    <form id="ccnaForm" autocomplete="off">
+
+
+
+<!-- Question 1 -->
+<div class="question" data-qtype="single" data-correct="C">
+    <div class="question-title">1. Which device will create broadcast domains and raise effective bandwidth?</div>
+    <ul class="options-list">
+        <label class="option-item"><li><input type="radio" name="osi_q1" value="A"> A. Firewall</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q1" value="B"> B. Hub</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q1" value="C"> C. Router</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q1" value="D"> D. Switch</li></label>
+    </ul>
+</div>
+
+<!-- Question 2 -->
+<div class="question" data-qtype="single" data-correct="D">
+    <div class="question-title">2. Which devices create collision domains, raising effective bandwidth?</div>
+    <ul class="options-list">
+        <label class="option-item"><li><input type="radio" name="osi_q2" value="A"> A. Firewalls</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q2" value="B"> B. Hubs</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q2" value="C"> C. Routers</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q2" value="D"> D. Switches</li></label>
+    </ul>
+</div>
+
+<!-- Question 3 -->
+<div class="question" data-qtype="single" data-correct="D">
+    <div class="question-title">3. In which zone should an email server be located?</div>
+    <ul class="options-list">
+        <label class="option-item"><li><input type="radio" name="osi_q3" value="A"> A. Inside zone</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q4" value="B"> B. Outside zone</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q3" value="C"> C. DNS zone</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q3" value="D"> D. DMZ</li></label>
+    </ul>
+</div>
+
+<!-- Question 4 -->
+<div class="question" data-qtype="single" data-correct="C">
+    <div class="question-title">4. If you had limited cable access for the distribution switches, which topology would you need to plan for?</div>
+    <ul class="options-list">
+        <label class="option-item"><li><input type="radio" name="osi_q4" value="A"> A. Star topology</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q4" value="B"> B. Full-mesh topology</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q4" value="C"> C. Partial-mesh topology</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q4" value="D"> D. Hybrid topology</li></label>
+    </ul>
+</div>
+
+<!-- Question 5 -->
+<div class="question" data-qtype="single" data-correct="B">
+    <div class="question-title">5. Which subprotocol inside of the PPP suite is responsible for tagging layer 3 protocols so that multiple protocols can be used over a PPP connection?</div>
+    <ul class="options-list">
+        <label class="option-item"><li><input type="radio" name="osi_q5" value="A"> A. MPLS</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q5" value="B"> B. NCP</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q5" value="C"> C. LCP</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q5" value="D"> D. PCP</li></label>
+    </ul>
+</div>
+
+<!-- Question 6 -->
+<div class="question" data-qtype="single" data-correct="A">
+    <div class="question-title">6. Which command will configure PPP on a serial interface?</div>
+    <ul class="options-list">
+        <label class="option-item"><li><input type="radio" name="osi_q6" value="A"> A. encapsulation ppp</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q6" value="B"> B. protocol ppp</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q6" value="C"> C. ppp enable</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q6" value="D"> D. ppp protocol</li></label>
+    </ul>
+</div>
+
+<!-- Question 7 -->
+<div class="question" data-qtype="single" data-correct="A">
+    <div class="question-title">7. What device connects the remote office DSL modem to the telco’s PSTN and the Internet?</div>
+    <ul class="options-list">
+        <label class="option-item"><li><input type="radio" name="osi_q7" value="A"> A. DSL access multiplier</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q7" value="B"> B. DSL concentrator</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q7" value="C"> C. 5ESS switch</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q7" value="D"> D. Digital cross-connect system</li></label>
+    </ul>
+</div>
+
+<!-- Question 8 -->
+<div class="question" data-qtype="single" data-correct="C">
+    <div class="question-title">8. When purchasing a Metro Ethernet connection, which option is generally tied to the monthly recurring cost of the connection?</div>
+    <ul class="options-list">
+        <label class="option-item"><li><input type="radio" name="osi_q8" value="A"> A. IP addresses used to support the service</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q8" value="B"> B. Routing protocols used to support the service</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q8" value="C"> C. The committed information rate on the EVC</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q8" value="D"> D. The use of QoS</li></label>
+    </ul>
+</div>
+
+<!-- Question 9 -->
+<div class="question" data-qtype="single" data-correct="C">
+    <div class="question-title">9. Which cloud service is likely to be used for software development?</div>
+    <ul class="options-list">
+        <label class="option-item"><li><input type="radio" name="osi_q9" value="A"> A. SaaS</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q9" value="B"> B. IaaS</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q9" value="C"> C. PaaS</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q9" value="D"> D. DRaaS</li></label>
+    </ul>
+</div>
+
+<!-- Question 10 -->
+<div class="question" data-qtype="single" data-correct="D">
+    <div class="question-title">10. You are running several web servers in a cloud with a server load balancer. As demand increases, you add web servers. According to the NIST standard of cloud computing, which feature can you use to increase your compute capability for demand?</div>
+    <ul class="options-list">
+        <label class="option-item"><li><input type="radio" name="osi_q10" value="A"> A. Resource pooling</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q10" value="B"> B. Measured services</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q10" value="C"> C. Broad network access</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q10" value="D"> D. Rapid elasticity</li></label>
+    </ul>
+</div>
+
+<!-- Question 11 -->
+<div class="question" data-qtype="single" data-correct="B">
+    <div class="question-title">11. Which flags are used during the three-way handshake process for TCP?</div>
+    <ul class="options-list">
+        <label class="option-item"><li><input type="radio" name="osi_q11" value="A"> A. FIN and ACK</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q11" value="B"> B. SYN and ACK</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q11" value="C"> C. SYN and FIN</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q11" value="D"> D. SYN and RDY</li></label>
+    </ul>
+</div>
+
+<!-- Question 12 -->
+<div class="question" data-qtype="single" data-correct="C">
+    <div class="question-title">12. Which network is part of the summary route of 172.16.32.0/21?</div>
+    <ul class="options-list">
+        <label class="option-item"><li><input type="radio" name="osi_q12" value="A"> A. 172.16.64.0/24</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q12" value="B"> B. 172.16.48.0/24</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q12" value="C"> C. 172.16.40.0/24</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q12" value="D"> D. 172.16.38.0/24</li></label>
+    </ul>
+</div>
+
+<!-- Question 13 -->
+<div class="question" data-qtype="single" data-correct="D">
+    <div class="question-title">13. Which classification of IP address does 225.34.5.4 belong to?</div>
+    <ul class="options-list">
+        <label class="option-item"><li><input type="radio" name="osi_q13" value="A"> A. Class A</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q13" value="B"> B. Class B</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q13" value="C"> C. Class C</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q13" value="D"> D. Class D</li></label>
+    </ul>
+</div>
+
+<!-- Question 14 -->
+<div class="question" data-qtype="single" data-correct="B">
+    <div class="question-title">14. What is the process of stateful DHCPv6 for IPv6?</div>
+    <ul class="options-list">
+        <label class="option-item"><li><input type="radio" name="osi_q14" value="A"> A. Discover, Offer, Request, Acknowledge</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q14" value="B"> B. Solicit, Advertise, Request, Reply</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q14" value="C"> C. Neighbor Solicitation, Neighbor Advertisement</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q14" value="D"> D. Router Solicitation, Router Advertisement</li></label>
+    </ul>
+</div>
+
+<!-- Question 15 -->
+<div class="question" data-qtype="single" data-correct="C">
+    <div class="question-title">15. When SLAAC is performed on an IPv6 host, which process happens first?</div>
+    <ul class="options-list">
+        <label class="option-item"><li><input type="radio" name="osi_q15" value="A"> A. A Router Solicitation message is sent from the client.</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q15" value="B"> B. A Router Advertisement message is sent from the router.</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q15" value="C"> C. A link-local address is auto-configured on the client.</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q15" value="D"> D. DAD is performed on the IPv6 address.</li></label>
+    </ul>
+</div>
+
+<!-- Question 16 -->
+<div class="question" data-qtype="single" data-correct="C">
+    <div class="question-title">16. In IPv6, the solicited-node multicast message is used for what?</div>
+    <ul class="options-list">
+        <label class="option-item"><li><input type="radio" name="osi_q16" value="A"> A. Discovery of the gateway</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q16" value="B"> B. Discovery of the network ID</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q16" value="C"> C. Resolution of the MAC address for an IPv6 address</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q16" value="D"> D. Capability discovery of neighboring devices</li></label>
+    </ul>
+</div>
+
+
+<!-- Question 17 -->
+<div class="question" data-qtype="single" data-correct="B">
+    <div class="question-title">17. The following figure is an Ethernet frame. What is field A in the figure?</div>
+    
+    <!-- Table représentant la trame Ethernet de l'image -->
+    <table border="1" cellpadding="8" cellspacing="0" style="border-collapse: collapse; text-align: center; width: 100%; margin: 15px 0; font-family: sans-serif;">
+        <tr bgcolor="#f9f9f9">
+            <td style="width: 12%;">7-byte preamble</td>
+            <td style="width: 5%; font-size: 0.9em; writing-mode: vertical-lr; transform: rotate(180deg); padding: 5px 2px;">SFD</td>
+            <td style="width: 15%; font-weight: bold; background-color: #eef;">Field A</td>
+            <td style="width: 15%;">Field B</td>
+            <td style="width: 5%; font-size: 0.9em; writing-mode: vertical-lr; transform: rotate(180deg); padding: 5px 2px;">Field C</td>
+            <td style="width: 38%;">Field D</td>
+            <td style="width: 10%;">Field E</td>
+        </tr>
+    </table>
+
+    <ul class="options-list">
+        <label class="option-item"><li><input type="radio" name="osi_q17" value="A"> A. Source MAC address</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q17" value="B"> B. Destination MAC address</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q17" value="C"> C. Type field</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q17" value="D"> D. Frame Checking Sequence (FCS)</li></label>
+    </ul>
+</div>
+
+<!-- Question 18 -->
+<div class="question" data-qtype="single" data-correct="B">
+    <div class="question-title">18. In the following figure, what is field C used for?</div>
+    
+    <!-- Table représentant la trame Ethernet de l'image -->
+    <table border="1" cellpadding="8" cellspacing="0" style="border-collapse: collapse; text-align: center; width: 100%; margin: 15px 0; font-family: sans-serif;">
+        <tr bgcolor="#f9f9f9">
+            <td style="width: 12%;">7-byte preamble</td>
+            <td style="width: 5%; font-size: 0.9em; writing-mode: vertical-lr; transform: rotate(180deg); padding: 5px 2px;">SFD</td>
+            <td style="width: 15%;">Field A</td>
+            <td style="width: 15%;">Field B</td>
+            <td style="width: 5%; font-weight: bold; background-color: #eef; font-size: 0.9em; writing-mode: vertical-lr; transform: rotate(180deg); padding: 5px 2px;">Field C</td>
+            <td style="width: 38%;">Field D</td>
+            <td style="width: 10%;">Field E</td>
+        </tr>
+    </table>
+
+    <ul class="options-list">
+        <label class="option-item"><li><input type="radio" name="osi_q18" value="A"> A. The destination MAC address</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q18" value="B"> B. The next upper-layer protocol to send the information to</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q18" value="C"> C. The beginning of data, also called the start frame delimiter</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q18" value="D"> D. The cyclical redundancy checksum value</li></label>
+    </ul>
+</div>
+
+<!-- Question 19 -->
+<div class="question" data-qtype="single" data-correct="B">
+    <div class="question-title">19. Which command would you use to reset the MAC address table for learned MAC addresses in a switch?</div>
+    <ul class="options-list">
+        <label class="option-item"><li><input type="radio" name="osi_q19" value="A"> A. reset mac address-table</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q19" value="B"> B. clear mac-address-table dynamic</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q19" value="C"> C. clear mac-address-table</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q19" value="D"> D. clear mac table</li></label>
+    </ul>
+</div>
+
+<!-- Question 20 -->
+<div class="question" data-qtype="single" data-correct="A">
+    <div class="question-title">20. You need to see all of the MAC addresses associated with a single interface. Which command would you use?</div>
+    <ul class="options-list">
+        <label class="option-item"><li><input type="radio" name="osi_q20" value="A"> A. Switch&gt;show mac address-table interfaces fast 0/1</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q20" value="B"> B. Switch&gt;show address-table interfaces fast 0/1</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q20" value="C"> C. Switch#show mac interfaces fast 0/1</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q20" value="D"> D. Switch#show address-table fast 0/1</li></label>
+    </ul>
+</div>
+
+<!-- Question 21 -->
+<div class="question" data-qtype="single" data-correct="D">
+    <div class="question-title">21. Which statement is correct about the following figure?</div>
+    
+    <!-- Code console extrait de l'image -->
+    <pre style="background-color: #f4f4f4; border: 1px solid #ccc; padding: 10px; font-family: monospace; font-size: 13px; line-height: 1.4; overflow-x: auto; margin: 15px 0;">
+Switch#show monitor session 1 detail
+Session 1
+---------
+Type                    : Local Session
+Description             : -
+Source Ports            :
+    RX only             : None
+    TX only             : None
+    Both                : Fa0/1
+Source VLANs            :
+    RX only             : None
+    TX only             : None
+    Both                : 2
+Source RSPAN VLAN       : None
+Destination Ports       : Fa0/2
+    Encapsulation       : Native
+    Ingress             : Disabled
+Filter VLANs            : None
+Dest RSPAN VLAN         : None</pre>
+
+    <ul class="options-list">
+        <label class="option-item"><li><input type="radio" name="osi_q21" value="A"> A. The source interface is Fa0/1 with a destination interface of Fa0/2.</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q21" value="B"> B. The source interface is Fa0/2 with a destination interface of Fa0/1.</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q21" value="C"> C. The source interface is Fa0/1 with a destination interface of Fa0/2 via VLAN 2.</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q21" value="D"> D. The source interface is Fa0/1 and VLAN 2 with a destination interface of Fa0/2.</li></label>
+    </ul>
+</div>
+<!-- Question 22 -->
+<div class="question" data-qtype="single" data-correct="C">
+    <div class="question-title">22. When VLANs are configured in global configuration mode, where are the VLANs stored by default?</div>
+    <ul class="options-list">
+        <label class="option-item"><li><input type="radio" name="osi_q22" value="A"> A. In the running configuration or RAM</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q22" value="B"> B. In the startup configuration or NVRAM</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q22" value="C"> C. In the vlan.dat file on the flash</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q22" value="D"> D. In the vlan.dat file on the NVRAM</li></label>
+    </ul>
+</div>
+
+<!-- Question 23 -->
+<div class="question" data-qtype="single" data-correct="B">
+    <div class="question-title">23. Which command will allow you to configure interfaces Gi1/1 to Gi1/12?</div>
+    <ul class="options-list">
+        <label class="option-item"><li><input type="radio" name="osi_q23" value="A"> A. interface gigabitethernet range 1/1 - 12</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q23" value="B"> B. interface range gigabitethernet 1/1 - 12</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q23" value="C"> C. interface range gigabitethernet 1/1 1/12</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q23" value="D"> D. interface range gigabitethernet range 1/1,12</li></label>
+    </ul>
+</div>
+
+<!-- Question 24 -->
+<div class="question" data-qtype="single" data-correct="D">
+    <div class="question-title">24. You have VLAN 10 and VLAN 11 configured on a trunk switchport as allowed. What will happen if you enter the command switchport trunk allowed vlan 12 on the trunk interface?</div>
+    <ul class="options-list">
+        <label class="option-item"><li><input type="radio" name="osi_q24" value="A"> A. VLAN 12 will be added to the existing allowed VLAN list.</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q24" value="B"> B. VLANs 1 through 12 will be added to the allowed VLAN list.</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q24" value="C"> C. The native VLAN will be switched to VLAN 12.</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q24" value="D"> D. Only VLAN 12 will be on the allowed VLAN list.</li></label>
+    </ul>
+</div>
+
+<!-- Question 25 -->
+<div class="question" data-qtype="single" data-correct="D">
+    <div class="question-title">25. Which protocol assists in synchronizing a VLAN database across multiple Cisco switches?</div>
+    <ul class="options-list">
+        <label class="option-item"><li><input type="radio" name="osi_q25" value="A"> A. NTP</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q25" value="B"> B. IGMP</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q25" value="C"> C. ISL</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q25" value="D"> D. VTP</li></label>
+    </ul>
+</div>
+
+<!-- Question 26 -->
+<div class="question" data-qtype="single" data-correct="C">
+    <div class="question-title">26. In the following figure, interface Gi 1/1 on both switches is configured as a trunk, between the switches. Which statement is correct about the following figure?</div>
+    
+    <!-- Code console extrait de l'image -->
+    <pre style="background-color: #f4f4f4; border: 1px solid #ccc; padding: 10px; font-family: monospace; font-size: 13px; line-height: 1.4; overflow-x: auto; margin: 15px 0;">
+SwitchA#show interfaces status
+
+Port      Name Status       Vlan      Duplex  Speed Type
+Gi1/1     Switch B          trunk     full    auto 10/100/1000-TX
+Gi1/2     Computer A        23        auto    auto 10/100/1000-TX
+Gi1/3     Computer B        23        auto    auto 10/100/1000-TX
+Gi1/4     Computer C        23        a-full  a-10 10/100/1000-Tx
+[output Cut]
+
+SwitchB#show interfaces status
+
+Port      Name Status       Vlan      Duplex  SpeedType
+Gi1/1     Switch A          trunk     a-half  auto 10/100/1000-TX
+Gi1/2     Computer D 41     auto      auto    10/100/1000-TX
+Gi1/3     Computer E 41     auto      auto    10/100/1000-TX
+Gi1/4     Computer F 41     a-full    a-10    10/100/1000-TX
+[output Cut]</pre>
+
+    <ul class="options-list">
+        <label class="option-item"><li><input type="radio" name="osi_q26" value="A"> A. The interface Gi1/1, which is connecting the switches, has a wiring fault.</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q26" value="B"> B. The interface Gi1/1 is operating nominally.</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q26" value="C"> C. The interface Gi1/1, which is connecting the switches, has the wrong duplex configured.</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q26" value="D"> D. The two switches have a VLAN mismatch</li></label>
+    </ul>
+</div>
+
+<!-- Question 27 -->
+<div class="question" data-qtype="single" data-correct="D">
+    <div class="question-title">27. You are examining the output of the command show cdp neighbors detail. One of the devices has the capability of S and R. What does this mean?</div>
+    <ul class="options-list">
+        <label class="option-item"><li><input type="radio" name="osi_q27" value="A"> A. The device has source route bridge capability.</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q27" value="B"> B. The device has switch capability.</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q27" value="C"> C. The device has router capability.</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q27" value="D"> D. The device has switch and router capability.</li></label>
+    </ul>
+</div>
+
+<!-- Question 28 -->
+<div class="question" data-qtype="single" data-correct="C">
+    <div class="question-title">28. Your network is connected in a star topology. You are assessing a network upgrade. Which command will help you determine the version of IOS on the switches and routers in your network with the least amount of effort?</div>
+    <ul class="options-list">
+        <label class="option-item"><li><input type="radio" name="osi_q28" value="A"> A. show version</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q28" value="B"> B. show running-config</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q28" value="C"> C. show cdp neighbors detail</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q28" value="D"> D. show lldp neighbors</li></label>
+    </ul>
+</div>
+
+<!-- Question 29 -->
+<div class="question" data-qtype="single" data-correct="A">
+    <div class="question-title">29. You have just configured the adjacent side of an EtherChannel from the console and receive the message in the following figure. What is the problem?</div>
+    
+    <!-- Code de log extrait de l'image -->
+    <pre style="background-color: #f4f4f4; border: 1px solid #ccc; padding: 10px; font-family: monospace; font-size: 12px; line-height: 1.4; overflow-x: auto; margin: 15px 0;">
+%PM-4-ERR_DISABLE: channel-misconfig error detected on Gig0/1, putting Gig0/1 in err-disable state
+%LINK-5-CHANGED: Interface GigabitEthernet0/1, changed state to down
+%LINEPROTO-5-UPDOWN: Line protocol on Interface GigabitEthernet0/1, changed state to down
+%LINEPROTO-5-UPDOWN: Line protocol on Interface Port-channel 1, changed state to down
+%PM-4-ERR_DISABLE: channel-misconfig error detected on Gig0/2, putting Gig0/2 in err-disable state
+%LINK-5-CHANGED: Interface GigabitEthernet0/2, changed state to down
+%LINEPROTO-5-UPDOWN: Line protocol on Interface GigabitEthernet0/2, changed state to down</pre>
+
+    <ul class="options-list">
+        <label class="option-item"><li><input type="radio" name="osi_q29" value="A"> A. One of the switches is configured with on mode and the other with desirable mode.</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q29" value="B"> B. One of the switches is configured with auto mode and the other with desirable mode.</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q29" value="C"> C. One of the switches is configured with active mode and the other with active mode.</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q29" value="D"> D. One of the switches is configured with passive mode and the other with passive mode.</li></label>
+    </ul>
+</div>
+
+<!-- Question 30 -->
+<div class="question" data-qtype="single" data-correct="C">
+    <div class="question-title">30. You have configured the command channel-group 1 mode active on a range of interfaces that will participate in an EtherChannel. Which pseudo interface is created for overall management of the EtherChannel?</div>
+    <ul class="options-list">
+        <label class="option-item"><li><input type="radio" name="osi_q30" value="A"> A. ether-channel 1</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q30" value="B"> B. port-group 1</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q30" value="C"> C. port-channel 1</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q30" value="D"> D. channel-group 1</li></label>
+    </ul>
+</div>
+
+<!-- Question 31 -->
+<div class="question" data-qtype="single" data-correct="A">
+    <div class="question-title">31. You are configuring a channel group for two interfaces. You configure the command channel-group 1 mode passive. What must be configured on the other switch to use LACP?</div>
+    <ul class="options-list">
+        <label class="option-item"><li><input type="radio" name="osi_q31" value="A"> A. The other switch must be configured with channel-group 1 mode active.</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q31" value="B"> B. The other switch must be configured with channel-group 1 mode desirable.</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q31" value="C"> C. The other switch must be configured with channel-group 1 mode on.</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q31" value="D"> D. The other switch must be configured with channel-group 1 mode auto.</li></label>
+    </ul>
+</div>
+
+<!-- Question 32 -->
+<div class="question" data-qtype="single" data-correct="B">
+    <div class="question-title">32. When you connect a device to a switch, the device takes a minute before it is reachable via its IP address. What should be configured to fix this issue so that you can get immediate access to the device?</div>
+    <ul class="options-list">
+        <label class="option-item"><li><input type="radio" name="osi_q32" value="A"> A. Turn off auto-negotiation on the interface.</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q32" value="B"> B. Configure PortFast mode for Spanning Tree.</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q32" value="C"> C. Configure BPDU Guard mode for Spanning Tree.</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q32" value="D"> D. Turn off port security.</li></label>
+    </ul>
+</div>
+
+<!-- Question 33 -->
+<div class="question" data-qtype="single" data-correct="B">
+    <div class="question-title">33. You enter the show spanning-tree vlan 100 command on a switch. The output shows that all ports on the switch are in designated mode. What can be determined from this?</div>
+    <ul class="options-list">
+        <label class="option-item"><li><input type="radio" name="osi_q33" value="A"> A. This switch is connected to a root bridge.</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q33" value="B"> B. This switch is the root bridge.</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q33" value="C"> C. This switch is not participating in STP.</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q33" value="D"> D. This switch is a backup root bridge.</li></label>
+    </ul>
+</div>
+
+<!-- Question 34 -->
+<div class="question" data-qtype="single" data-correct="B">
+    <div class="question-title">34. You have BPDU Guard configured on an interface. You receive a call that the interface is down. You perform a show interface gi 0/1 only to find that the port is in an err-disabled state. What caused the err-disabled state?</div>
+    <ul class="options-list">
+        <label class="option-item"><li><input type="radio" name="osi_q34" value="A"> A. A neighboring switch recalculated its STP.</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q34" value="B"> B. The endpoint device connected to the interface sent a BPDU.</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q34" value="C"> C. The endpoint device was disconnected for a long period of time.</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q34" value="D"> D. The interface is transitioning between an up and down state rapidly, called interface flapping.</li></label>
+    </ul>
+</div>
+
+<!-- Question 35 -->
+<div class="question" data-qtype="single" data-correct="B">
+    <div class="question-title">35. Which AP mode requires all traffic to be centrally switched at the WLC?</div>
+    <ul class="options-list">
+        <label class="option-item"><li><input type="radio" name="osi_q35" value="A"> A. Monitor mode</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q35" value="B"> B. Local mode</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q35" value="C"> C. FlexConnect mode</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q35" value="D"> D. Central mode</li></label>
+    </ul>
+</div>
+
+<!-- Question 36 -->
+<div class="question" data-qtype="single" data-correct="B">
+    <div class="question-title">36. Which AP mode supports location-based services but will not serve clients?</div>
+    <ul class="options-list">
+        <label class="option-item"><li><input type="radio" name="osi_q36" value="A"> A. FlexConnect mode</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q36" value="B"> B. Monitor mode</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q36" value="C"> C. Local mode</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q36" value="D"> D. Locate mode</li></label>
+    </ul>
+</div>
+
+<!-- Question 37 -->
+<div class="question" data-qtype="single" data-correct="B">
+    <div class="question-title">37. You have configured a LAG consisting of two links for your wireless LAN controller (WLC). What will happen if one of the links fails?</div>
+    <ul class="options-list">
+        <label class="option-item"><li><input type="radio" name="osi_q37" value="A"> A. Both links will enter into an err-disabled mode.</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q37" value="B"> B. The traffic on the failed link will be migrated to the active link.</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q37" value="C"> C. Both links will enter into an administratively disabled mode.</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q37" value="D"> D. Only half of the traffic will be sent over the active link.</li></label>
+    </ul>
+</div>
+
+<!-- Question 38 -->
+<div class="question" data-qtype="single" data-correct="D">
+    <div class="question-title">38. Which protocol will encrypt the entire packet from the switch or router to the AAA server?</div>
+    <ul class="options-list">
+        <label class="option-item"><li><input type="radio" name="osi_q38" value="A"> A. 802.1X</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q38" value="B"> B. IPsec</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q38" value="C"> C. RADIUS</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q38" value="D"> D. TACACS+</li></label>
+    </ul>
+</div>
+
+<!-- Question 39 -->
+<div class="question" data-qtype="single" data-correct="D">
+    <div class="question-title">39. Which copy method will encrypt the IOS over the network during an upgrade?</div>
+    <ul class="options-list">
+        <label class="option-item"><li><input type="radio" name="osi_q39" value="A"> A. HTTP</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q39" value="B"> B. TFTP</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q39" value="C"> C. FTP</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q39" value="D"> D. SCP</li></label>
+    </ul>
+</div>
+
+<!-- Question 40 -->
+<div class="question" data-qtype="single" data-correct="B">
+    <div class="question-title">40. When you configure a WLAN, what is the default QoS configured for the WLAN?</div>
+    <ul class="options-list">
+        <label class="option-item"><li><input type="radio" name="osi_q40" value="A"> A. Gold</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q40" value="B"> B. Silver</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q40" value="C"> C. Bronze</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q40" value="D"> D. Platinum</li></label>
+    </ul>
+</div>
+
+
+
+    <!-- Question 41 -->
+<div class="question" data-qtype="single" data-correct="D">
+    <div class="question-title">41. You configure Router A in the following figure with a route statement to get to Network B. However, you cannot ping a host on Network B. What is the problem?</div>
+    
+    <!-- Schéma Réseau Intégré -->
+    <div style="display: flex; align-items: center; justify-content: space-between; width: 100%; max-width: 900px; margin: 20px auto; font-family: Arial, sans-serif; position: relative;">
+        <!-- Network A -->
+        <div style="display: flex; flex-direction: column; align-items: center; width: 160px;">
+            <div style="font-weight: bold; font-size: 14px;">Network A</div>
+            <div style="font-weight: bold; font-size: 13px; margin-bottom: 10px;">192.168.1.0/24</div>
+            <svg viewBox="0 0 100 65" style="width: 60px;"><rect x="15" y="5" width="70" height="45" rx="4" fill="#f5f5f5" stroke="#444" stroke-width="2"/><rect x="20" y="10" width="60" height="35" fill="#fff" stroke="#444"/><polygon points="40,50 60,50 65,60 35,60" fill="#d0d0d0" stroke="#444"/><rect x="10" y="60" width="80" height="5" rx="2" fill="#bcbcbc" stroke="#444"/></svg>
+            <div style="width: 2px; height: 30px; background-color: #333;"></div>
+            <svg viewBox="0 0 120 40" style="width: 80px;"><polygon points="0,15 20,0 120,0 100,15" fill="#4faadc" stroke="#005a87"/><polygon points="0,15 100,15 100,35 0,35" fill="#0091d4" stroke="#005a87"/><polygon points="100,15 120,0 120,20 100,35" fill="#0072a3" stroke="#005a87"/><path d="M15,22 L35,22 M20,18 L15,22 L20,26 M30,18 L35,22 L30,26" stroke="#fff" stroke-width="2" fill="none"/></svg>
+            <div style="width: 2px; height: 30px; background-color: #333;"></div>
+            <svg viewBox="0 0 100 65" style="width: 60px;"><rect x="15" y="5" width="70" height="45" rx="4" fill="#f5f5f5" stroke="#444" stroke-width="2"/><rect x="20" y="10" width="60" height="35" fill="#fff" stroke="#444"/><polygon points="40,50 60,50 65,60 35,60" fill="#d0d0d0" stroke="#444"/><rect x="10" y="60" width="80" height="5" rx="2" fill="#bcbcbc" stroke="#444"/></svg>
+        </div>
+
+        <!-- Liaisons et Routeurs -->
+        <div style="display: flex; align-items: center; flex-grow: 1; justify-content: space-between; position: relative; margin: 0 10px;">
+            <div style="height: 2px; background-color: #333; flex-grow: 1; position: relative;">
+                <div style="position: absolute; font-size: 11px; top: 10px; left: 10px; text-align: center;">⤷ <strong>Fa0/1</strong><br>192.168.1.1/24</div>
+            </div>
+            
+            <!-- Router A -->
+            <div style="display: flex; flex-direction: column; align-items: center; position: relative; width: 90px;">
+                <svg viewBox="0 0 100 60"><ellipse cx="50" cy="15" rx="45" ry="12" fill="#4faadc" stroke="#005a87" stroke-width="1.5"/><path d="M5,15 L5,45 A45,12 0 0,0 95,45 L95,15 A45,12 0 0,1 5,15 Z" fill="#0076a3" stroke="#005a87" stroke-width="1.5"/><path d="M25,15 L40,15 M30,11 L25,15 L30,19 M75,15 L60,15 M70,11 L75,15 L70,19" stroke="#fff" stroke-width="2" fill="none"/></svg>
+                <div style="position: absolute; top: 20px; color: #fff; font-size: 11px; font-weight: bold;">Router A</div>
+                <div style="position: absolute; font-size: 11px; top: 45px; right: -40px; text-align: center;">⤷ <strong>S0/0</strong><br>192.168.2.1/30</div>
+            </div>
+
+            <!-- Lien Série -->
+            <div style="width: 80px; height: 30px;">
+                <svg viewBox="0 0 100 30" preserveAspectRatio="none" style="width: 100%; height: 100%;"><path d="M 0,15 L 35,15 L 25,25 L 65,5 L 55,15 L 100,15" fill="none" stroke="#ff0000" stroke-width="2.5"/></svg>
+            </div>
+
+            <!-- Router B -->
+            <div style="display: flex; flex-direction: column; align-items: center; position: relative; width: 90px;">
+                <svg viewBox="0 0 100 60"><ellipse cx="50" cy="15" rx="45" ry="12" fill="#4faadc" stroke="#005a87" stroke-width="1.5"/><path d="M5,15 L5,45 A45,12 0 0,0 95,45 L95,15 A45,12 0 0,1 5,15 Z" fill="#0076a3" stroke="#005a87" stroke-width="1.5"/><path d="M25,15 L40,15 M30,11 L25,15 L30,19 M75,15 L60,15 M70,11 L75,15 L70,19" stroke="#fff" stroke-width="2" fill="none"/></svg>
+                <div style="position: absolute; top: 20px; color: #fff; font-size: 11px; font-weight: bold;">Router B</div>
+                <div style="position: absolute; font-size: 11px; top: 45px; left: -40px; text-align: center;">⤶ <strong>S0/1</strong><br>192.168.2.2/30</div>
+            </div>
+
+            <div style="height: 2px; background-color: #333; flex-grow: 1; position: relative;">
+                <div style="position: absolute; font-size: 11px; top: 10px; right: 10px; text-align: center;">⤶ <strong>Fa0/1</strong><br>192.168.3.1/24</div>
+            </div>
+        </div>
+
+        <!-- Network B -->
+        <div style="display: flex; flex-direction: column; align-items: center; width: 160px;">
+            <div style="font-weight: bold; font-size: 14px;">Network B</div>
+            <div style="font-weight: bold; font-size: 13px; margin-bottom: 10px;">192.168.3.0/24</div>
+            <svg viewBox="0 0 100 65" style="width: 60px;"><rect x="15" y="5" width="70" height="45" rx="4" fill="#f5f5f5" stroke="#444" stroke-width="2"/><rect x="20" y="10" width="60" height="35" fill="#fff" stroke="#444"/><polygon points="40,50 60,50 65,60 35,60" fill="#d0d0d0" stroke="#444"/><rect x="10" y="60" width="80" height="5" rx="2" fill="#bcbcbc" stroke="#444"/></svg>
+            <div style="width: 2px; height: 30px; background-color: #333;"></div>
+            <svg viewBox="0 0 120 40" style="width: 80px;"><polygon points="0,15 20,0 120,0 100,15" fill="#4faadc" stroke="#005a87"/><polygon points="0,15 100,15 100,35 0,35" fill="#0091d4" stroke="#005a87"/><polygon points="100,15 120,0 120,20 100,35" fill="#0072a3" stroke="#005a87"/><path d="M15,22 L35,22 M20,18 L15,22 L20,26 M30,18 L35,22 L30,26" stroke="#fff" stroke-width="2" fill="none"/></svg>
+            <div style="width: 2px; height: 30px; background-color: #333;"></div>
+            <svg viewBox="0 0 100 65" style="width: 60px;"><rect x="15" y="5" width="70" height="45" rx="4" fill="#f5f5f5" stroke="#444" stroke-width="2"/><rect x="20" y="10" width="60" height="35" fill="#fff" stroke="#444"/><polygon points="40,50 60,50 65,60 35,60" fill="#d0d0d0" stroke="#444"/><rect x="10" y="60" width="80" height="5" rx="2" fill="#bcbcbc" stroke="#444"/></svg>
+        </div>
+    </div>
+
+    <ul class="options-list">
+        <label class="option-item"><li><input type="radio" name="osi_q41" value="A"> A. You must issue the ip routing command.</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q41" value="B"> B. The host on Network B is misconfigured.</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q41" value="C"> C. The host on Network A is misconfigured.</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q41" value="D"> D. You must enter a network route on Router B for Network A.</li></label>
+    </ul>
+</div>
+
+<!-- Question 42 -->
+<div class="question" data-qtype="single" data-correct="A">
+    <div class="question-title">42. A router has three routes to the same network: one route from RIP with a metric of 4, another from OSPF with a metric of 3053092, and another from EIGRP with a metric of 4039043. Which of the three routes will be used for the routing decision?</div>
+    <ul class="options-list">
+        <label class="option-item"><li><input type="radio" name="osi_q42" value="A"> A. EIGRP</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q42" value="B"> B. OSPF</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q42" value="C"> C. RIP</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q42" value="D"> D. All of the above</li></label>
+    </ul>
+</div>
+
+<!-- Question 43 -->
+<div class="question" data-qtype="single" data-correct="A">
+    <div class="question-title">43. Why can a route have a destination of an interface rather than an IP address?</div>
+    <ul class="options-list">
+        <label class="option-item"><li><input type="radio" name="osi_q43" value="A"> A. Serial interfaces are point-to-point connections.</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q43" value="B"> B. The router on the other side of an interface routes all traffic discovered.</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q43" value="C"> C. Routing tables cause the destination address to change.</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q43" value="D"> D. All of the above.</li></label>
+    </ul>
+</div>
+
+<!-- Question 44 -->
+<div class="question" data-qtype="single" data-correct="B">
+    <div class="question-title">44. Which command will configure a static route with an administrative distance higher than RIP?</div>
+    <ul class="options-list">
+        <label class="option-item"><li><input type="radio" name="osi_q44" value="A"> A. ip route 192.168.2.0 255.255.255.0 192.168.4.1 110</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q44" value="B"> B. ip route 192.168.2.0 255.255.255.0 192.168.4.1 130</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q44" value="C"> C. ip route 110 192.168.2.0 255.255.255.0 192.168.4.1</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q44" value="D"> D. ip route 130 192.168.2.0 255.255.255.0 192.168.4.1</li></label>
+    </ul>
+</div>
+
+<!-- Question 45 -->
+<div class="question" data-qtype="single" data-correct="B">
+    <div class="question-title">45. What is the purpose of the RIPv2 holddown timer?</div>
+    <ul class="options-list">
+        <label class="option-item"><li><input type="radio" name="osi_q45" value="A"> A. Holddown timers allow for time between when a route becomes invalid and it is flushed from the route table.</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q45" value="B"> B. Holddown timers allow for time between when a route has become unreachable and when it can be updated again.</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q45" value="C"> C. Holddown timers define the time when a route becomes invalid.</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q45" value="D"> D. Holddown timers define the time when a valid route is present in the route table.</li></label>
+    </ul>
+</div>
+
+<!-- Question 46 -->
+<div class="question" data-qtype="single" data-correct="C">
+    <div class="question-title">46. You perform a ping to a host on the network. However, the first packet is dropped. Why did the first packet drop?</div>
+    <ul class="options-list">
+        <label class="option-item"><li><input type="radio" name="osi_q46" value="A"> A. The local router dropped the first packet.</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q46" value="B"> B. The route table was updating.</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q46" value="C"> C. The ARP request timed out the ping packet.</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q46" value="D"> D. The remote router dropped the first packet.</li></label>
+    </ul>
+</div>
+
+<!-- Question 47 -->
+<div class="question" data-qtype="single" data-correct="A">
+    <div class="question-title">47. You are configuring RIP for a network and you need to advertise the network. Which command will advertise the route for 203.244.234.0/24?</div>
+    <ul class="options-list">
+        <label class="option-item"><li><input type="radio" name="osi_q47" value="A"> A. network 203.244.234.0</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q47" value="B"> B. network 203.244.234.0 255.255.255.0</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q47" value="C"> C. network 203.244.234.0 0.0.0.255</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q47" value="D"> D. network 203.244.234.0/24</li></label>
+    </ul>
+</div>
+
+<!-- Question 48 -->
+<div class="question" data-qtype="single" data-correct="C">
+    <div class="question-title">48. In the following figure, what type of routing is being used?</div>
+    
+    <!-- Schéma Réseau Intégré (ROAS) -->
+    <div style="display: flex; flex-direction: column; align-items: center; width: 100%; max-width: 400px; margin: 20px auto; font-family: Arial, sans-serif; position: relative;">
+        
+        <!-- Routeur -->
+        <div style="display: flex; flex-direction: column; align-items: center; position: relative; width: 120px; z-index: 2;">
+            <svg viewBox="0 0 100 60"><ellipse cx="50" cy="15" rx="45" ry="12" fill="#4faadc" stroke="#005a87" stroke-width="1.5"/><path d="M5,15 L5,45 A45,12 0 0,0 95,45 L95,15 A45,12 0 0,1 5,15 Z" fill="#0076a3" stroke="#005a87" stroke-width="1.5"/><path d="M25,15 L40,15 M30,11 L25,15 L30,19 M75,15 L60,15 M70,11 L75,15 L70,19" stroke="#fff" stroke-width="2" fill="none"/></svg>
+        </div>
+
+        <!-- Câble Trunk -->
+        <div style="width: 2px; height: 50px; background-color: #333; position: relative;">
+            <div style="position: absolute; left: 10px; top: 15px; font-size: 13px; font-weight: normal; white-space: nowrap;">Trunk</div>
+        </div>
+
+        <!-- Switch -->
+        <div style="display: flex; flex-direction: column; align-items: center; position: relative; width: 140px; z-index: 2; margin-top: -2px;">
+            <svg viewBox="0 0 120 40"><polygon points="0,15 20,0 120,0 100,15" fill="#4faadc" stroke="#005a87"/><polygon points="0,15 100,15 100,35 0,35" fill="#0091d4" stroke="#005a87"/><polygon points="100,15 120,0 120,20 100,35" fill="#0072a3" stroke="#005a87"/><path d="M15,22 L35,22 M20,18 L15,22 L20,26 M30,18 L35,22 L30,26" stroke="#fff" stroke-width="2" fill="none"/></svg>
+        </div>
+
+        <!-- Câbles d'accès vers les PC -->
+        <div style="display: flex; justify-content: space-between; width: 100%; margin-top: -5px; position: relative;">
+            <!-- Lien Gauche -->
+            <div style="width: 50%; height: 50px; border-right: 2px solid #333; transform: skewX(-25deg); transform-origin: top right; position: relative;">
+                <div style="position: absolute; left: -10px; top: 10px; font-size: 13px; transform: skewX(25deg);">Access</div>
+            </div>
+            <!-- Lien Droit -->
+            <div style="width: 50%; height: 50px; border-left: 2px solid #333; transform: skewX(25deg); transform-origin: top left; position: relative;">
+                <div style="position: absolute; right: -10px; top: 10px; font-size: 13px; transform: skewX(-25deg);">Access</div>
+            </div>
+        </div>
+
+        <!-- Hôtes Finaux (VLANs) -->
+        <div style="display: flex; justify-content: space-between; width: 100%; margin-top: 10px;">
+            <!-- PC VLAN 2 -->
+            <div style="display: flex; flex-direction: column; align-items: center; width: 120px;">
+                <svg viewBox="0 0 100 65" style="width: 70px;"><rect x="15" y="5" width="70" height="45" rx="4" fill="#f5f5f5" stroke="#444" stroke-width="2"/><rect x="20" y="10" width="60" height="35" fill="#fff" stroke="#444"/><polygon points="40,50 60,50 65,60 35,60" fill="#d0d0d0" stroke="#444"/><rect x="10" y="60" width="80" height="5" rx="2" fill="#bcbcbc" stroke="#444"/></svg>
+                <div style="font-size: 13px; font-weight: bold; margin-top: 5px;">VLAN 2</div>
+            </div>
+            <!-- PC VLAN 3 -->
+            <div style="display: flex; flex-direction: column; align-items: center; width: 120px;">
+                <svg viewBox="0 0 100 65" style="width: 70px;"><rect x="15" y="5" width="70" height="45" rx="4" fill="#f5f5f5" stroke="#444" stroke-width="2"/><rect x="20" y="10" width="60" height="35" fill="#fff" stroke="#444"/><polygon points="40,50 60,50 65,60 35,60" fill="#d0d0d0" stroke="#444"/><rect x="10" y="60" width="80" height="5" rx="2" fill="#bcbcbc" stroke="#444"/></svg>
+                <div style="font-size: 13px; font-weight: bold; margin-top: 5px;">VLAN 3</div>
+            </div>
+        </div>
+
+    </div>
+
+    <ul class="options-list">
+        <label class="option-item"><li><input type="radio" name="osi_q48" value="A"> A. Default routing</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q48" value="B"> B. SVI routing</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q48" value="C"> C. ROAS routing</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q48" value="D"> D. Stub routing</li></label>
+    </ul>
+</div>
+
+<!-- Question 49 -->
+<div class="question" data-qtype="single" data-correct="D">
+    <div class="question-title">49. Which command must be enabled on a switch to enable routing between switched virtual interfaces for VLAN routing?</div>
+    <ul class="options-list">
+        <label class="option-item"><li><input type="radio" name="osi_q49" value="A"> A. ip route svi</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q49" value="B"> B. feature svi routing</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q49" value="C"> C. svi routing</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q49" value="D"> D. ip routing</li></label>
+    </ul>
+</div>
+
+<!-- Question 50 -->
+<div class="question" data-qtype="single" data-correct="C">
+    <div class="question-title">50. In the following figure, why do the first and third ARP entries have a dash for their age?</div>
+    
+    <!-- Code console extrait de l'image -->
+    <pre style="background-color: #f4f4f4; border: 1px solid #ccc; padding: 10px; font-family: monospace; font-size: 13px; line-height: 1.4; overflow-x: auto; margin: 15px 0;">
+Switch#show ip arp
+Protocol  Address      Age(min)  Hardware Addr   Type  Interface
+Internet  172.16.10.1   -        00d0.565d.05ac  ARPA  Ethernet1
+Internet  172.16.10.2   6        0030.9492.ee55  ARPA  Ethernet1
+Internet  172.16.20.1   -        00d0.565d.05ab  ARPA  Ethernet0</pre>
+
+    <ul class="options-list">
+        <label class="option-item"><li><input type="radio" name="osi_q50" value="A"> A. The entries are static ARP entries.</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q50" value="B"> B. The entries have just been added to the ARP table.</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q50" value="C"> C. The entries belong to the physical interfaces of the router.</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q50" value="D"> D. The entries have less than 1 minute before they expire.</li></label>
+    </ul>
+</div>
+
+<!-- Question 51 -->
+<div class="question" data-qtype="single" data-correct="C">
+    <div class="question-title">51. Which field in the IP header is used to prevent a packet from endlessly routing?</div>
+    <ul class="options-list">
+        <label class="option-item"><li><input type="radio" name="osi_q51" value="A"> A. Checksum</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q51" value="B"> B. Flags</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q51" value="C"> C. TTL</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q51" value="D"> D. Header length</li></label>
+    </ul>
+</div>
+
+<!-- Question 52 -->
+<div class="question" data-qtype="single" data-correct="A">
+    <div class="question-title">52. Which packet forwarding method is the fastest and does not directly use the central processing unit (CPU)?</div>
+    <ul class="options-list">
+        <label class="option-item"><li><input type="radio" name="osi_q52" value="A"> A. Cisco Express Forwarding (CEF)</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q52" value="B"> B. Process switching</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q52" value="C"> C. Fast switching</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q52" value="D"> D. Expedited forwarding</li></label>
+    </ul>
+</div>
+
+<!-- Question 53 -->
+<div class="question" data-qtype="single" data-correct="C">
+    <div class="question-title">53. You see a number of IPv6 packets on your network with a destination address of ff02::a. What can be concluded about what is running on your network?</div>
+    <ul class="options-list">
+        <label class="option-item"><li><input type="radio" name="osi_q53" value="A"> A. Routing Information Protocol Next Generation (RIPng) is running on the network.</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q53" value="B"> B. Open Shortest Path First version 3 (OSPFv3) is running on the network.</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q53" value="C"> C. Enhanced Interior Gateway Routing Protocol (EIGRP) for IPv6 is running on the network.</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q53" value="D"> D. Stateless Address Autoconfiguration (SLAAC) is running on the network.</li></label>
+    </ul>
+</div>
+
+<!-- Question 54 -->
+<div class="question" data-qtype="single" data-correct="B">
+    <div class="question-title">54. You ping from a router to another router and receive back !!!!!. What does this mean?</div>
+    <ul class="options-list">
+        <label class="option-item"><li><input type="radio" name="osi_q54" value="A"> A. All packets have been dropped.</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q54" value="B"> B. All packets are successfully acknowledged.</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q54" value="C"> C. There is congestion in the path.</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q54" value="D"> D. The packets were received, but after the ICMP timeout.</li></label>
+    </ul>
+</div>
+
+<!-- Question 55 -->
+<div class="question" data-qtype="single" data-correct="C">
+    <div class="question-title">55. You want to ping a router on your network from interface Serial 0/0 and not the path in the route table. How can you achieve this?</div>
+    <ul class="options-list">
+        <label class="option-item"><li><input type="radio" name="osi_q55" value="A"> A. This cannot be done; packets cannot disregard the route table.</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q55" value="B"> B. Enter the interface from the global configuration mode, and ping the remote router.</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q55" value="C"> C. Enter extended ping, and specify the exit interface.</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q55" value="D"> D. Configure a temporary route for the router exit interface.</li></label>
+    </ul>
+</div>
+
+<!-- Question 56 -->
+<div class="question" data-qtype="single" data-correct="A">
+    <div class="question-title">56. You perform a traceroute to a destination network and receive back several lines of output. On the end of each line are three parameters such as 1 192.168.1.1 20 msec 34 msec 67 msec. What do they mean?</div>
+    <ul class="options-list">
+        <label class="option-item"><li><input type="radio" name="osi_q56" value="A"> A. They are the three response times of each ICMP request.</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q56" value="B"> B. They are the minimum, maximum, and average of the ICMP query.</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q56" value="C"> C. They are the minimum, average, and maximum of the ICMP query.</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q56" value="D"> D. They are the maximum, average, and minimum of the ICMP query.</li></label>
+    </ul>
+</div>
+
+<!-- Question 57 -->
+<div class="question" data-qtype="single" data-correct="C">
+    <div class="question-title">57. Which key sequence will cause a break during a network command such as ping or traceroute?</div>
+    <ul class="options-list">
+        <label class="option-item"><li><input type="radio" name="osi_q57" value="A"> A. Ctrl+C</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q57" value="B"> B. Ctrl+4</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q57" value="C"> C. Ctrl+Shift+6</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q57" value="D"> D. Ctrl+Shift+1</li></label>
+    </ul>
+</div>
+
+<!-- Question 58 -->
+<div class="question" data-qtype="single" data-correct="B">
+    <div class="question-title">58. In the following figure, Host A suddenly cannot communicate with Host B. Using the ping command, which device will you ping first to diagnose the problem?</div>
+    
+    <!-- Schéma Réseau Intégré -->
+    <div style="display: flex; align-items: center; justify-content: space-between; width: 100%; max-width: 900px; margin: 25px auto; font-family: Arial, sans-serif; position: relative;">
+        
+        <!-- Segment LAN Gauche (Switch A & Host A) -->
+        <div style="display: flex; flex-direction: column; align-items: center; width: 160px;">
+            <div style="font-size: 13px; font-weight: bold; margin-bottom: 5px; white-space: nowrap;">192.168.1.254/24</div>
+            <!-- Switch A -->
+            <div style="display: flex; flex-direction: column; align-items: center; position: relative; width: 110px;">
+                <svg viewBox="0 0 120 40"><polygon points="0,15 20,0 120,0 100,15" fill="#4faadc" stroke="#005a87"/><polygon points="0,15 100,15 100,35 0,35" fill="#0091d4" stroke="#005a87"/><polygon points="100,15 120,0 120,20 100,35" fill="#0072a3" stroke="#005a87"/><path d="M15,22 L35,22 M20,18 L15,22 L20,26 M30,18 L35,22 L30,26" stroke="#fff" stroke-width="2" fill="none"/></svg>
+                <div style="position: absolute; top: 18px; color: #fff; font-size: 11px; font-weight: bold;">Switch A</div>
+            </div>
+            <div style="width: 2px; height: 35px; background-color: #333;"></div>
+            <!-- Host A -->
+            <div style="display: flex; flex-direction: column; align-items: center; position: relative; width: 60px;">
+                <svg viewBox="0 0 100 65"><rect x="15" y="5" width="70" height="45" rx="4" fill="#f5f5f5" stroke="#444" stroke-width="2"/><rect x="20" y="10" width="60" height="35" fill="#fff" stroke="#444"/><polygon points="40,50 60,50 65,60 35,60" fill="#d0d0d0" stroke="#444"/><rect x="10" y="60" width="80" height="5" rx="2" fill="#bcbcbc" stroke="#444"/></svg>
+                <div style="position: absolute; top: 18px; color: #333; font-size: 10px; font-weight: bold;">Host A</div>
+            </div>
+        </div>
+
+        <!-- Cœurs de réseaux (Liaisons horizontales & Routeurs) -->
+        <div style="display: flex; align-items: center; flex-grow: 1; justify-content: space-between; position: relative; margin: 0 10px;">
+            <!-- Lien Switch A -> Router A -->
+            <div style="height: 2px; background-color: #333; flex-grow: 1; position: relative;">
+                <div style="position: absolute; font-size: 11px; top: 10px; left: 15px; text-align: center; white-space: nowrap;">⤷ <strong>Gi0/0</strong><br>192.168.1.1/24</div>
+            </div>
+            
+            <!-- Router A -->
+            <div style="display: flex; flex-direction: column; align-items: center; position: relative; width: 95px; margin-top: 10px;">
+                <svg viewBox="0 0 100 60"><ellipse cx="50" cy="15" rx="45" ry="12" fill="#4faadc" stroke="#005a87" stroke-width="1.5"/><path d="M5,15 L5,45 A45,12 0 0,0 95,45 L95,15 A45,12 0 0,1 5,15 Z" fill="#0076a3" stroke="#005a87" stroke-width="1.5"/><path d="M25,15 L40,15 M30,11 L25,15 L30,19 M75,15 L60,15 M70,11 L75,15 L70,19" stroke="#fff" stroke-width="2" fill="none"/></svg>
+                <div style="position: absolute; top: 20px; color: #fff; font-size: 11px; font-weight: bold;">Router A</div>
+                <div style="position: absolute; font-size: 11px; top: 45px; right: -45px; text-align: center; white-space: nowrap;">⤷ <strong>S0/3/0</strong><br>192.168.2.1/30</div>
+            </div>
+
+            <!-- Lien WAN Série Rouge -->
+            <div style="width: 80px; height: 30px;">
+                <svg viewBox="0 0 100 30" preserveAspectRatio="none" style="width: 100%; height: 100%;"><path d="M 0,15 L 35,15 L 25,25 L 65,5 L 55,15 L 100,15" fill="none" stroke="#ff0000" stroke-width="2.5"/></svg>
+            </div>
+
+            <!-- Router B -->
+            <div style="display: flex; flex-direction: column; align-items: center; position: relative; width: 95px; margin-top: 10px;">
+                <svg viewBox="0 0 100 60"><ellipse cx="50" cy="15" rx="45" ry="12" fill="#4faadc" stroke="#005a87" stroke-width="1.5"/><path d="M5,15 L5,45 A45,12 0 0,0 95,45 L95,15 A45,12 0 0,1 5,15 Z" fill="#0076a3" stroke="#005a87" stroke-width="1.5"/><path d="M25,15 L40,15 M30,11 L25,15 L30,19 M75,15 L60,15 M70,11 L75,15 L70,19" stroke="#fff" stroke-width="2" fill="none"/></svg>
+                <div style="position: absolute; top: 20px; color: #fff; font-size: 11px; font-weight: bold;">Router B</div>
+                <div style="position: absolute; font-size: 11px; top: 45px; left: -45px; text-align: center; white-space: nowrap;">⤶ <strong>S0/3/0</strong><br>192.168.2.2/30</div>
+            </div>
+
+            <!-- Lien Router B -> Switch B -->
+            <div style="height: 2px; background-color: #333; flex-grow: 1; position: relative;">
+                <div style="position: absolute; font-size: 11px; top: 10px; right: 15px; text-align: center; white-space: nowrap;">⤶ <strong>Gi0/0</strong><br>192.168.3.1/24</div>
+            </div>
+        </div>
+
+        <!-- Segment LAN Droit (Switch B & Host B) -->
+        <div style="display: flex; flex-direction: column; align-items: center; width: 160px;">
+            <div style="font-size: 13px; font-weight: bold; margin-bottom: 5px; white-space: nowrap;">192.168.3.254/24</div>
+            <!-- Switch B -->
+            <div style="display: flex; flex-direction: column; align-items: center; position: relative; width: 110px;">
+                <svg viewBox="0 0 120 40"><polygon points="0,15 20,0 120,0 100,15" fill="#4faadc" stroke="#005a87"/><polygon points="0,15 100,15 100,35 0,35" fill="#0091d4" stroke="#005a87"/><polygon points="100,15 120,0 120,20 100,35" fill="#0072a3" stroke="#005a87"/><path d="M15,22 L35,22 M20,18 L15,22 L20,26 M30,18 L35,22 L30,26" stroke="#fff" stroke-width="2" fill="none"/></svg>
+                <div style="position: absolute; top: 18px; color: #fff; font-size: 11px; font-weight: bold;">Switch B</div>
+            </div>
+            <div style="width: 2px; height: 35px; background-color: #333;"></div>
+            <!-- Host B -->
+            <div style="display: flex; flex-direction: column; align-items: center; position: relative; width: 60px;">
+                <svg viewBox="0 0 100 65"><rect x="15" y="5" width="70" height="45" rx="4" fill="#f5f5f5" stroke="#444" stroke-width="2"/><rect x="20" y="10" width="60" height="35" fill="#fff" stroke="#444"/><polygon points="40,50 60,50 65,60 35,60" fill="#d0d0d0" stroke="#444"/><rect x="10" y="60" width="80" height="5" rx="2" fill="#bcbcbc" stroke="#444"/></svg>
+                <div style="position: absolute; top: 18px; color: #333; font-size: 10px; font-weight: bold;">Host B</div>
+            </div>
+        </div>
+
+    </div>
+
+    <ul class="options-list">
+        <label class="option-item"><li><input type="radio" name="osi_q58" value="A"> A. Switch A</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q58" value="B"> B. Router A</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q58" value="C"> C. Router B</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q58" value="D"> D. Switch B</li></label>
+    </ul>
+</div>
+
+<!-- Question 59 -->
+<div class="question" data-qtype="single" data-correct="C">
+    <div class="question-title">59. Which command can you use to verify that a ping packet is exiting the interface you expect it to exit, which in this example is Gi0/1 with an IP address of 192.168.3.5?</div>
+    <ul class="options-list">
+        <label class="option-item"><li><input type="radio" name="osi_q59" value="A"> A. ping 192.168.3.5 Gi 0/1</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q59" value="B"> B. ping Gi 0/1 192.168.3.5</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q59" value="C"> C. debug ip packet</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q59" value="D"> D. debug ip ping</li></label>
+    </ul>
+</div>
+
+<!-- Question 60 -->
+<div class="question" data-qtype="single" data-correct="B">
+    <div class="question-title">60. Which is a correct statement about the following figure?</div>
+    
+    <!-- Code console extrait de l'image -->
+    <pre style="background-color: #f4f4f4; border: 1px solid #ccc; padding: 10px; font-family: monospace; font-size: 13px; line-height: 1.4; overflow-x: auto; margin: 15px 0;">
+Tracing the route to 192.168.3.1
+
+  1   192.168.10.2   10 msec   1 msec   0 msec
+  2   192.168.10.6   2 msec    2 msec   3 msec
+  3              *        *        *
+  4   192.168.20.3   2 msec    3 msec   3 msec
+RouterA#</pre>
+
+    <ul class="options-list">
+        <label class="option-item"><li><input type="radio" name="osi_q60" value="A"> A. The third hop is down.</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q60" value="B"> B. The third hop is not responding to ICMP requests.</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q60" value="C"> C. The traceroute never completed.</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q60" value="D"> D. The third hop is unavailable and packets have been rerouted.</li></label>
+    </ul>
+</div>
+
+<!-- Question 61 -->
+<div class="question" data-qtype="single" data-correct="D">
+    <div class="question-title">61. Which additional feature is available when using an extended ping?</div>
+    <ul class="options-list">
+        <label class="option-item"><li><input type="radio" name="osi_q61" value="A"> A. Larger datagram size</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q61" value="B"> B. Larger repeat counts</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q61" value="C"> C. Changing the timeout</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q61" value="D"> D. Source interface or IP address</li></label>
+    </ul>
+</div>
+
+<!-- Question 62 -->
+<div class="question" data-qtype="single" data-correct="A">
+    <div class="question-title">62. You want to perform a traceroute with more than three ICMP packets using an extended traceroute. Which attribute will you change to allow for multiple ICMP packets?</div>
+    <ul class="options-list">
+        <label class="option-item"><li><input type="radio" name="osi_q62" value="A"> A. Probe count</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q62" value="B"> B. Numeric display</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q62" value="C"> C. Maximum time to live</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q62" value="D"> D. Packet type</li></label>
+    </ul>
+</div>
+
+<!-- Question 63 -->
+<div class="question" data-qtype="single" data-correct="C">
+    <div class="question-title">63. Which statement is true of routers in the same area in regard to OSPF?</div>
+    <ul class="options-list">
+        <label class="option-item"><li><input type="radio" name="osi_q63" value="A"> A. All routers in the same area have the same neighbor table.</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q63" value="B"> B. All routers in the same area have the same hello/dead timers.</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q63" value="C"> C. All routers in the same area have the same topology table.</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q63" value="D"> D. All routers in the same area have the same process IDs.</li></label>
+    </ul>
+</div>
+
+<!-- Question 64 -->
+<div class="question" data-qtype="single" data-correct="B">
+    <div class="question-title">64. Which OSPF packets contain link-state and routing information?</div>
+    <ul class="options-list">
+        <label class="option-item"><li><input type="radio" name="osi_q64" value="A"> A. Hello packets</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q64" value="B"> B. LSA packets</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q64" value="C"> C. LSAck packets</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q64" value="D"> D. Dead packets</li></label>
+    </ul>
+</div>
+
+<!-- Question 65 -->
+<div class="question" data-qtype="single" data-correct="C">
+    <div class="question-title">65. What option should be configured along with interface tracking that will allow the original router to regain its active status once a failed link is repaired?</div>
+    <ul class="options-list">
+        <label class="option-item"><li><input type="radio" name="osi_q65" value="A"> A. Interface tracking resets</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q65" value="B"> B. Failback option</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q65" value="C"> C. Preempt option</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q65" value="D"> D. Priority tracking</li></label>
+    </ul>
+</div>
+
+<!-- Question 66 -->
+<div class="question" data-qtype="single" data-correct="A">
+    <div class="question-title">66. Which is a disadvantage of using NAT?</div>
+    <ul class="options-list">
+        <label class="option-item"><li><input type="radio" name="osi_q66" value="A"> A. Creates switching path delays</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q66" value="B"> B. Introduces security weaknesses</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q66" value="C"> C. Requires address renumbering</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q66" value="D"> D. Increases bandwidth utilization</li></label>
+    </ul>
+</div>
+
+<!-- Question 67 -->
+<div class="question" data-qtype="single" data-correct="B">
+    <div class="question-title">67. Which type of NAT is used for one-to-one mapping between local and global addresses?</div>
+    <ul class="options-list">
+        <label class="option-item"><li><input type="radio" name="osi_q67" value="A"> A. Dynamic NAT</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q67" value="B"> B. Static NAT</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q67" value="C"> C. NAT Overloading</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q67" value="D"> D. Symmetric NAT</li></label>
+    </ul>
+</div>
+
+<!-- Question 68 -->
+<div class="question" data-qtype="single" data-correct="B">
+    <div class="question-title">68. Which protocol helps synchronize time for routers and switches?</div>
+    <ul class="options-list">
+        <label class="option-item"><li><input type="radio" name="osi_q68" value="A"> A. SNMP</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q68" value="B"> B. NTP</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q68" value="C"> C. Syslog</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q68" value="D"> D. ICMP</li></label>
+    </ul>
+</div>
+
+<!-- Question 69 -->
+<div class="question" data-qtype="single" data-correct="A">
+    <div class="question-title">69. Which protocol and port number does DNS use for direct queries?</div>
+    <ul class="options-list">
+        <label class="option-item"><li><input type="radio" name="osi_q69" value="A"> A. UDP/53</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q69" value="B"> B. TCP/53</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q69" value="C"> C. UDP/55</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q69" value="D"> D. UDP/68</li></label>
+    </ul>
+</div>
+
+<!-- Question 70 -->
+<div class="question" data-qtype="single" data-correct="C">
+    <div class="question-title">70. Which version of SNMP supports the Inform SNMP message?</div>
+    <ul class="options-list">
+        <label class="option-item"><li><input type="radio" name="osi_q70" value="A"> A. SNMP version 1</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q70" value="B"> B. SNMP version v2</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q70" value="C"> C. SNMP version 2c</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q70" value="D"> D. SNMP version 3</li></label>
+    </ul>
+</div>
+
+
+<!-- Question 71 -->
+<div class="question" data-qtype="single" data-correct="B">
+    <div class="question-title">71. Which command will configure all event logs to be sent to a syslog server?</div>
+    <ul class="options-list">
+        <label class="option-item"><li><input type="radio" name="osi_q71" value="A"> A. logging server 192.168.1.6</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q71" value="B"> B. logging 192.168.1.6</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q71" value="C"> C. logging host 192.168.1.6</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q71" value="D"> D. syslog server 192.168.1.6</li></label>
+    </ul>
+</div>
+
+<!-- Question 72 -->
+<div class="question" data-qtype="single" data-correct="C">
+    <div class="question-title">72. Which command will configure a router to use DHCP for IP address assignment?</div>
+    <ul class="options-list">
+        <label class="option-item"><li><input type="radio" name="osi_q72" value="A"> A. RouterA(config)#ip address dhcp</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q72" value="B"> B. RouterA(config-if)#ip address auto</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q72" value="C"> C. RouterA(config-if)#ip address dhcp</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q72" value="D"> D. RouterA(config)#ip address auto</li></label>
+    </ul>
+</div>
+
+<!-- Question 73 -->
+<div class="question" data-qtype="single" data-correct="B">
+    <div class="question-title">73. Which measurement describes the time a packet takes from source to destination?</div>
+    <ul class="options-list">
+        <label class="option-item"><li><input type="radio" name="osi_q73" value="A"> A. Bandwidth</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q73" value="B"> B. Delay</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q73" value="C"> C. Jitter</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q73" value="D"> D. Loss</li></label>
+    </ul>
+</div>
+
+<!-- Question 74 -->
+<div class="question" data-qtype="single" data-correct="A">
+    <div class="question-title">74. Which layer 3 protocol is used for marking packets with QoS?</div>
+    <ul class="options-list">
+        <label class="option-item"><li><input type="radio" name="osi_q74" value="A"> A. DSCP</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q74" value="B"> B. 802.1Q</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q74" value="C"> C. CoS</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q74" value="D"> D. QoE</li></label>
+    </ul>
+</div>
+
+<!-- Question 75 -->
+<div class="question" data-qtype="single" data-correct="C">
+    <div class="question-title">75. You have enabled the SCP server on a switch, but when you try to log in it returns “access denied.” Which command must you configure to allow access to the SCP server if your username was scpadmin and your password was Sybex?</div>
+    <ul class="options-list">
+        <label class="option-item"><li><input type="radio" name="osi_q75" value="A"> A. ip scp user scpadmin password Sybex</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q75" value="B"> B. username scpadmin password Sybex</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q75" value="C"> C. username scpadmin privilege-level 15 password Sybex</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q75" value="D"> D. ip scp user scpadmin privilege-level 15 password Sybex</li></label>
+    </ul>
+</div>
+
+<!-- Question 76 -->
+<div class="question" data-qtype="single" data-correct="D">
+    <div class="question-title">76. In a basic VLAN hopping attack, which switch feature do attackers take advantage of?</div>
+    <ul class="options-list">
+        <label class="option-item"><li><input type="radio" name="osi_q76" value="A"> A. An open Telnet connection</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q76" value="B"> B. Automatic encapsulation negotiation</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q76" value="C"> C. Forwarding of broadcasts</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q76" value="D"> D. The default automatic trunking configuration</li></label>
+    </ul>
+</div>
+
+<!-- Question 77 -->
+<div class="question" data-qtype="single" data-correct="C">
+    <div class="question-title">77. Which security mitigation technique can be used to stop a MAC address flooding attack?</div>
+    <ul class="options-list">
+        <label class="option-item"><li><input type="radio" name="osi_q77" value="A"> A. ACLs</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q77" value="B"> B. NAT</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q77" value="C"> C. Port security</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q77" value="D"> D. VLAN access control lists (VACLs)</li></label>
+    </ul>
+</div>
+
+<!-- Question 78 -->
+<div class="question" data-qtype="single" data-correct="A">
+    <div class="question-title">78. Which of the following is a recommended physical security method?</div>
+    <ul class="options-list">
+        <label class="option-item"><li><input type="radio" name="osi_q78" value="A"> A. Locking doors</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q78" value="B"> B. Installing antivirus software</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q78" value="C"> C. Enabling firewalls</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q78" value="D"> D. Applying directory-level permissions</li></label>
+    </ul>
+</div>
+
+<!-- Question 79 -->
+<div class="question" data-qtype="single" data-correct="C">
+    <div class="question-title">79. You are connected to the console of a switch. As you are configuring the switch, console logging is disrupting your commands and making it hard to configure the switch properly. Which command will allow the console message to still appear but not disrupt what you are typing?</div>
+    <ul class="options-list">
+        <label class="option-item"><li><input type="radio" name="osi_q79" value="A"> A. Switch#no logging inline</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q79" value="B"> B. Switch(config)#logging synchronous</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q79" value="C"> C. Switch(config-line)#logging synchronous</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q79" value="D"> D. Switch#logging synchronous</li></label>
+    </ul>
+</div>
+
+<!-- Question 80 -->
+<div class="question" data-qtype="single" data-correct="D">
+    <div class="question-title">80. You have a router that you configured with a password, but you have forgotten the password. You have a copy of a recent configuration, and the password line reads as password 7 06074352EFF6. How can you access the router?</div>
+    <ul class="options-list">
+        <label class="option-item"><li><input type="radio" name="osi_q80" value="A"> A. You must call the Cisco Technical Assistance Center to reverse the password.</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q80" value="B"> B. You need to enter the password 06074352EFF6.</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q80" value="C"> C. Log into another router and type decrypt-password 06074352EFF6 in privileged exec mode.</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q80" value="D"> D. Perform a password recovery on the router.</li></label>
+    </ul>
+</div>
+
+<!-- Question 81 -->
+<div class="question" data-qtype="single" data-correct="C">
+    <div class="question-title">81. Which port must be open to the RADIUS or AAA server for authentication from the authenticator?</div>
+    <ul class="options-list">
+        <label class="option-item"><li><input type="radio" name="osi_q81" value="A"> A. UDP/49</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q81" value="B"> B. UDP/1821</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q81" value="C"> C. UDP/1812</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q81" value="D"> D. UDP/1813</li></label>
+    </ul>
+</div>
+
+<!-- Question 82 -->
+<div class="question" data-qtype="single" data-correct="B">
+    <div class="question-title">82. What is a consideration that can restrict GRE tunnel creation?</div>
+    <ul class="options-list">
+        <label class="option-item"><li><input type="radio" name="osi_q82" value="A"> A. The tunnel interface number</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q82" value="B"> B. ACLs on the firewall</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q82" value="C"> C. Speed of the tunnel</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q82" value="D"> D. Number of hops between the source and destination</li></label>
+    </ul>
+</div>
+
+<!-- Question 83 -->
+<div class="question" data-qtype="single" data-correct="B">
+    <div class="question-title">83. Which WAN protocol does not support multicast packets?</div>
+    <ul class="options-list">
+        <label class="option-item"><li><input type="radio" name="osi_q83" value="A"> A. GRE</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q83" value="B"> B. IPsec</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q83" value="C"> C. PPP</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q83" value="D"> D. MPLS</li></label>
+    </ul>
+</div>
+
+<!-- Question 84 -->
+<div class="question" data-qtype="single" data-correct="A">
+    <div class="question-title">84. Which command will configure an access list that will deny Telnet access from the 192.168.2.0/24 network and allow all other traffic?</div>
+    <ul class="options-list">
+        <label class="option-item"><li><input type="radio" name="osi_q84" value="A"> A. access-list 101 deny tcp 192.168.2.0 0.0.0.255 any eq 23<br>access-list 101 permit ip any any</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q84" value="B"> B. access-list 101 deny 192.168.2.0 0.0.0.255 eq 23<br>access-list 101 permit ip any any</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q84" value="C"> C. access-list 101 block tcp 192.168.2.0 0.0.0.255 any eq 23<br>access-list 101 permit ip any any</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q84" value="D"> D. access-list 101 deny 192.168.2.0 0.0.0.255 any eq 23<br>access-list 101 permit any any</li></label>
+    </ul>
+</div>
+
+<!-- Question 85 -->
+<div class="question" data-qtype="single" data-correct="B">
+    <div class="question-title">85. You need to make a modification to a rule in a standard conventional access list. How can you achieve this?</div>
+    <ul class="options-list">
+        <label class="option-item"><li><input type="radio" name="osi_q85" value="A"> A. Enter the ACL editor and change the entry.</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q85" value="B"> B. Remove the entire ACL and add it back with the modification.</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q85" value="C"> C. Remove the line number and add the new line number back with the modification.</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q85" value="D"> D. Remove the entry with the no command and add it back.</li></label>
+    </ul>
+</div>
+
+<!-- Question 86 -->
+<div class="question" data-qtype="single" data-correct="D">
+    <div class="question-title">86. Which command is used to view the DHCP snooping database?</div>
+    <ul class="options-list">
+        <label class="option-item"><li><input type="radio" name="osi_q86" value="A"> A. show dhcp binding</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q86" value="B"> B. show ip dhcp binding</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q86" value="C"> C. show ip dhcp snooping database</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q86" value="D"> D. show ip dhcp snooping binding</li></label>
+    </ul>
+</div>
+
+<!-- Question 87 -->
+<div class="question" data-qtype="single" data-correct="C">
+    <div class="question-title">87. Refer to the following figure. What will happen when a computer with a different MAC address connects to the interface?</div>
+    
+    <!-- Code console extrait de l'image -->
+    <pre style="background-color: #f4f4f4; border: 1px solid #ccc; padding: 10px; font-family: monospace; font-size: 13px; line-height: 1.4; overflow-x: auto; margin: 15px 0;">
+switch(config)#int fa0/6
+switch(config-if)#switchport port-security
+switch(config-if)#switchport port-security mac-address sticky 00e4.6a51.8dd9</pre>
+
+    <ul class="options-list">
+        <label class="option-item"><li><input type="radio" name="osi_q87" value="A"> A. The computer will not be allowed to communicate, but the port will remain up.</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q87" value="B"> B. The computer will be allowed to communicate.</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q87" value="C"> C. The computer will not be allowed to communicate and the port will enter an err-disabled state.</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q87" value="D"> D. The computer will be allowed to communicate and the access will be logged.</li></label>
+    </ul>
+</div>
+
+<!-- Question 88 -->
+<div class="question" data-qtype="single" data-correct="A">
+    <div class="question-title">88. Which authentication method will allow an authenticated user to access only certain commands on a router or switch?</div>
+    <ul class="options-list">
+        <label class="option-item"><li><input type="radio" name="osi_q88" value="A"> A. TACACS+</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q88" value="B"> B. AAA</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q88" value="C"> C. RADIUS</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q88" value="D"> D. 802.1X</li></label>
+    </ul>
+</div>
+
+<!-- Question 89 -->
+<div class="question" data-qtype="single" data-correct="B">
+    <div class="question-title">89. You need to implement a wireless authentication system that provides encryption and authentication of user accounts. Which technology would you deploy?</div>
+    <ul class="options-list">
+        <label class="option-item"><li><input type="radio" name="osi_q89" value="A"> A. WPA2-PSK</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q89" value="B"> B. WPA2-EAP</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q89" value="C"> C. WPA2-LEAP</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q89" value="D"> D. WPA3-PSK</li></label>
+    </ul>
+</div>
+
+<!-- Question 90 -->
+<div class="question" data-qtype="single" data-correct="B">
+    <div class="question-title">90. When configuring a WLAN with WPA2 PSK using the GUI of a wireless LAN controller, which parameter policy should be configured for the highest security?</div>
+    <ul class="options-list">
+        <label class="option-item"><li><input type="radio" name="osi_q90" value="A"> A. 802.1X</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q90" value="B"> B. WPA2 Policy-AES</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q90" value="C"> C. WPA Policy</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q90" value="D"> D. PSK</li></label>
+    </ul>
+</div>
+
+<!-- Question 91 -->
+<div class="question" data-qtype="single" data-correct="B">
+    <div class="question-title">91. Which is the most important aspect to understand when automating changes across an enterprise?</div>
+    <ul class="options-list">
+        <label class="option-item"><li><input type="radio" name="osi_q91" value="A"> A. How to automate the change</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q91" value="B"> B. The effect of the change</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q91" value="C"> C. The topology of the network</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q91" value="D"> D. The connections between the devices</li></label>
+    </ul>
+</div>
+
+<!-- Question 92 -->
+<div class="question" data-qtype="single" data-correct="B">
+    <div class="question-title">92. Which is a popular scripting language used to automate changes that also allows for easy readability of the script?</div>
+    <ul class="options-list">
+        <label class="option-item"><li><input type="radio" name="osi_q92" value="A"> A. C++</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q92" value="B"> B. Python</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q92" value="C"> C. C#</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q92" value="D"> D. JSON</li></label>
+    </ul>
+</div>
+
+<!-- Question 93 -->
+<div class="question" data-qtype="single" data-correct="B">
+    <div class="question-title">93. Which tool allows you to manage all of your Cisco device licensing needs through a single user interface?</div>
+    <ul class="options-list">
+        <label class="option-item"><li><input type="radio" name="osi_q93" value="A"> A. Cisco SMARTnet</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q93" value="B"> B. Cisco License Manager</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q93" value="C"> C. Cisco Network Assistant</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q93" value="D"> D. Cisco Prime Infrastructure</li></label>
+    </ul>
+</div>
+
+<!-- Question 94 -->
+<div class="question" data-qtype="single" data-correct="A">
+    <div class="question-title">94. Which is a protocol found on the overlay of an SDN?</div>
+    <ul class="options-list">
+        <label class="option-item"><li><input type="radio" name="osi_q94" value="A"> A. VXLAN</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q94" value="B"> B. OSPF</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q94" value="C"> C. OpenFlow</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q94" value="D"> D. JSON</li></label>
+    </ul>
+</div>
+
+<!-- Question 95 -->
+<div class="question" data-qtype="single" data-correct="C">
+    <div class="question-title">95. Which is commonly used with the northbound interface of an SDN controller?</div>
+    <ul class="options-list">
+        <label class="option-item"><li><input type="radio" name="osi_q95" value="A"> A. CLOS</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q95" value="B"> B. OpenFlow</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q95" value="C"> C. Python</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q95" value="D"> D. NETCONF</li></label>
+    </ul>
+</div>
+
+<!-- Question 96 -->
+<div class="question" data-qtype="single" data-correct="A">
+    <div class="question-title">96. You need to configure some default servers for DNS, AAA, and NTP for device provisioning. Which section in Cisco DNA Center will allow you to configure these defaults?</div>
+    <ul class="options-list">
+        <label class="option-item"><li><input type="radio" name="osi_q96" value="A"> A. Design</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q96" value="B"> B. Discovery</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q96" value="C"> C. Provision</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q96" value="D"> D. Platform</li></label>
+    </ul>
+</div>
+
+<!-- Question 97 -->
+<div class="question" data-qtype="single" data-correct="D">
+    <div class="question-title">97. Which REST-based HTTP verb is used to update or replace data via the API?</div>
+    <ul class="options-list">
+        <label class="option-item"><li><input type="radio" name="osi_q97" value="A"> A. POST</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q97" value="B"> B. GET</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q97" value="C"> C. UPDATE</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q97" value="D"> D. PUT</li></label>
+    </ul>
+</div>
+
+
+<!-- Question 98 -->
+<div class="question" data-qtype="single" data-correct="C">
+    <div class="question-title">98. You just finished creating a script that will interface with Cisco DNA Center via the REST-based API. When you run the script, you receive a 400 status code. What is wrong?</div>
+    <ul class="options-list">
+        <label class="option-item"><li><input type="radio" name="osi_q98" value="A"> A. Nothing; it is okay.</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q98" value="B"> B. Forbidden request.</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q98" value="C"> C. Bad request.</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q98" value="D"> D. Internal server error.</li></label>
+    </ul>
+</div>
+
+<!-- Question 99 -->
+<div class="question" data-qtype="single" data-correct="A">
+    <div class="question-title">99. Which programming language is used for creating a Chef recipe to apply configuration management?</div>
+    <ul class="options-list">
+        <label class="option-item"><li><input type="radio" name="osi_q99" value="A"> A. Ruby</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q99" value="B"> B. Python</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q99" value="C"> C. PowerShell</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q99" value="D"> D. YAML</li></label>
+    </ul>
+</div>
+
+<!-- Question 100 -->
+<div class="question" data-qtype="single" data-correct="D">
+    <div class="question-title">100. Which statement best describes how the JSON file format starts and ends?</div>
+    <ul class="options-list">
+        <label class="option-item"><li><input type="radio" name="osi_q100" value="A"> A. A JSON file starts with double quotes and ends with double quotes.</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q100" value="B"> B. A JSON file starts with single quotes and ends with single quotes.</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q100" value="C"> C. A JSON file starts with square brackets and ends with square brackets.</li></label>
+        <label class="option-item"><li><input type="radio" name="osi_q100" value="D"> D. A JSON file starts with curly brackets and ends with curly brackets</li></label>
+    </ul>
+</div>
+
+
+
+
+
+
+
+
+
+
+ <button type="button" class="btn-submit" onclick="calculerScore()">Soumettre le test</button>
+    </form>
+
+    <div id="result"></div>
+</div>
+
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+    const questions = document.querySelectorAll('.question');
+
+
+    // 1. CRÉATION DU CHRONOMÈTRE DYNAMIQUE
+    const chronoDiv = document.createElement('div');
+    chronoDiv.id = 'chrono-dynamique';
+    chronoDiv.style.position = 'fixed';
+    chronoDiv.style.top = '10px';
+    chronoDiv.style.left = '10px';
+    chronoDiv.style.padding = '10px 15px';
+    chronoDiv.style.background = '#007BFF';
+    chronoDiv.style.color = '#fff';
+    chronoDiv.style.borderRadius = '5px';
+    chronoDiv.style.fontWeight = 'bold';
+    chronoDiv.style.zIndex = '1000';
+    chronoDiv.innerText = 'Temps : 00:00';
+    document.body.appendChild(chronoDiv);
+
+    let secondesEcoulees = 0; 
+    const chronoInterval = setInterval(() => {
+        secondesEcoulees++;
+        let minutes = Math.floor(secondesEcoulees / 60);
+        let secondes = secondesEcoulees % 60;
+        
+        let affichageMin = minutes < 10 ? '0' + minutes : minutes;
+        let affichageSec = secondes < 10 ? '0' + secondes : secondes;
+        
+        chronoDiv.innerText = `Temps : ${affichageMin}:${affichageSec}`;
+    }, 1000);
+    
+    // Crée et insère dynamiquement une zone d'affichage pour le score en haut de la page
+    const scoreDiv = document.createElement('div');
+    scoreDiv.id = 'score-dynamique';
+    scoreDiv.style.position = 'fixed';
+    scoreDiv.style.top = '10px';
+    scoreDiv.style.right = '10px';
+    scoreDiv.style.padding = '10px 15px';
+    scoreDiv.style.background = '#333';
+    scoreDiv.style.color = '#fff';
+    scoreDiv.style.borderRadius = '5px';
+    scoreDiv.style.fontWeight = 'bold';
+    scoreDiv.style.zIndex = '1000';
+    scoreDiv.innerText = 'Score : 0% (0 / ' + questions.length + ')';
+    document.body.appendChild(scoreDiv);
+
+    questions.forEach((question) => {
+        const inputs = question.querySelectorAll('input');
+        
+        inputs.forEach(input => {
+            input.addEventListener('change', () => {
+                const qType = question.getAttribute('data-qtype');
+                const correctAnswerAttr = question.getAttribute('data-correct');
+                const correctAnswers = correctAnswerAttr.split(','); 
+                
+                const totalChecked = question.querySelectorAll('input:checked').length;
+
+                if (qType === 'multiple') {
+                    // Si l'utilisateur a sélectionné le bon nombre de réponses attendues
+                    if (totalChecked === correctAnswers.length) {
+                        validerQuestion(question, correctAnswers, inputs);
+                    } else {
+                        effacerStyles(inputs);
+                    }
+                } else if (qType === 'single') {
+                    validerQuestion(question, correctAnswers, inputs);
+                }
+                
+                // Calculer le score à chaque changement, peu importe le type
+                actualiserScore(); 
+            });
+        });
+    });
+
+    function actualiserScore() {
+        const allQuestions = document.querySelectorAll('.question');
+        let totalQuestions = allQuestions.length;
+        let questionsReussies = 0;
+
+        allQuestions.forEach(question => {
+            const inputs = question.querySelectorAll('input');
+            const correctAnswerAttr = question.getAttribute('data-correct');
+            const correctAnswers = correctAnswerAttr.split(',');
+            
+            // Correction 1 : On vérifie si la question a reçu au moins une interaction 
+            // (soit elle est désactivée, soit au moins un input est coché)
+            const aDesInputsCoches = question.querySelectorAll('input:checked').length > 0;
+            const estDesactivee = question.querySelector('input').disabled;
+
+            if (estDesactivee || aDesInputsCoches) {
+                let sansFaute = true;
+                
+                inputs.forEach(input => {
+                    const estUneBonneReponse = correctAnswers.includes(input.value);
+                    // Erreur si une bonne réponse n'est pas cochée, ou si une mauvaise réponse est cochée
+                    if ((estUneBonneReponse && !input.checked) || (!estUneBonneReponse && input.checked)) {
+                        sansFaute = false;
+                    }
+                });
+
+                if (sansFaute) {
+                    questionsReussies++;
+                }
+            }
+        });
+
+        // Calcul mathématique du pourcentage
+        let pourcentage = totalQuestions > 0 ? Math.round((questionsReussies / totalQuestions) * 100) : 0;
+        
+        // Affichage dynamique dans l'encadré
+        document.getElementById('score-dynamique').innerText = `Score : ${pourcentage}% (${questionsReussies} / ${totalQuestions})`;
+    }
+});
+
+function validerQuestion(question, correctAnswers, inputs) {
+    inputs.forEach(input => {
+        const isCorrectOption = correctAnswers.includes(input.value);
+        const optionItem = input.closest('.option-item');
+        
+        if (isCorrectOption) {
+            optionItem.classList.add('correct-answer');
+        } else if (input.checked && !isCorrectOption) {
+            optionItem.classList.add('wrong-answer');
+        }
+        
+        input.disabled = true;
+    });
+}
+
+function effacerStyles(inputs) {
+    inputs.forEach(input => {
+        const optionItem = input.closest('.option-item');
+        if (optionItem) {
+            optionItem.classList.remove('correct-answer', 'wrong-answer');
+        }
+    });
+}
+
+</script>
+
+
+</body>
+</html>
